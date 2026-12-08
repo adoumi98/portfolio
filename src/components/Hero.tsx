@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BriefcaseBusiness, GraduationCap, MapPin } from "lucide-react";
 import type { Dictionary } from "@/content";
 import { site } from "@/lib/site";
 import { GitHubIcon, LinkedInIcon } from "./icons";
@@ -66,14 +66,18 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
               <dt className="sr-only">Status</dt>
               <dd>{t.status}</dd>
             </div>
-            {t.spec.map((row, i) => (
+            {t.spec.map((row) => (
               <div key={row.label} className="grid grid-cols-[6.5rem_1fr] gap-3 border-b border-line px-5 py-3.5 last:border-b-0">
                 <dt className="text-muted">{row.label}</dt>
                 <dd className="flex items-center gap-2.5 text-ink">
-                  {i === 1 ? (
+                  {row.icon === "cert" ? (
                     // eslint-disable-next-line @next/next/no-img-element -- static export, image already sized
                     <img src="/badges/aws-saa.png" alt="" width={32} height={32} className="size-8 shrink-0" />
-                  ) : null}
+                  ) : (
+                    <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-accent-soft text-accent" aria-hidden="true">
+                      {row.icon === "role" ? <BriefcaseBusiness className="size-4" /> : row.icon === "study" ? <GraduationCap className="size-4" /> : <MapPin className="size-4" />}
+                    </span>
+                  )}
                   {row.value}
                 </dd>
               </div>

@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 export const fr: Dictionary = {
   meta: {
-    title: "Aboubakr Doumi — Ingénieur Cloud & Infrastructure IA",
+    title: "Aboubakr Doumi — Platform Engineer",
     description:
       "Ingénieur Cloud & DevOps à Grenoble. Je construis des infrastructures AWS et Azure sécurisées et automatisées avec Terraform, Python et PowerShell, et j’utilise l’IA pour les construire plus vite et plus sûrement. Certifié AWS Solutions Architect – Associate.",
     ogLocale: "fr_FR",
@@ -21,17 +21,17 @@ export const fr: Dictionary = {
     switchLabel: "Read in English",
   },
   hero: {
-    eyebrow: "Ingénieur Cloud & Infrastructure IA",
+    eyebrow: "Platform Engineer",
     statement: "Je construis des infrastructures cloud sécurisées et automatisées, et j’utilise l’IA pour les construire *plus vite et plus sûrement.*",
     sub: "Ingénieur Cloud & DevOps chez Capgemini. Je conçois et j’exploite des environnements AWS et Azure de production avec Terraform, Python et PowerShell.",
     ctaPrimary: "Voir les réalisations",
     ctaSecondary: "Me contacter",
     status: "Alternance chez Capgemini jusqu’en sept. 2027",
     spec: [
-      { label: "Poste", value: "Ingénieur Cloud & DevOps, Capgemini" },
-      { label: "Certifié", value: "AWS Solutions Architect – Associate" },
-      { label: "Formation", value: "M2 Infrastructures & Cybersécurité, CESI" },
-      { label: "Basé à", value: "Grenoble · sur site ou hybride" },
+      { icon: "role", label: "Poste", value: "Ingénieur Cloud & DevOps, Capgemini" },
+      { icon: "cert", label: "Certifié", value: "AWS Solutions Architect – Associate" },
+      { icon: "study", label: "Formation", value: "M2 Infrastructures & Cybersécurité, CESI" },
+      { icon: "location", label: "Basé à", value: "Grenoble · sur site ou hybride" },
     ],
   },
   about: {

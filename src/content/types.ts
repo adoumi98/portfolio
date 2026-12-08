@@ -38,7 +38,7 @@ export type Dictionary = {
     sub: string;
     ctaPrimary: string;
     ctaSecondary: string;
-    spec: { label: string; value: string }[];
+    spec: { icon: "role" | "cert" | "study" | "location"; label: string; value: string }[];
     status: string;
   };
   about: {

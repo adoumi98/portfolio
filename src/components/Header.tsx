@@ -5,9 +5,13 @@ import { useEffect, useState } from "react";
 import type { Dictionary } from "@/content";
 import type { Locale } from "@/lib/site";
 import { site } from "@/lib/site";
+import { FlagFR, FlagUK } from "./Flags";
 import { GitHubIcon, LinkedInIcon } from "./icons";
 
 type Props = { t: Dictionary["nav"]; locale: Locale };
+
+const RESTORE_KEY = "portfolio-scroll-restore";
+const HEADER = 64; // sticky header height in px
 
 export function Header({ t, locale }: Props) {
   const [open, setOpen] = useState(false);
@@ -23,6 +27,30 @@ export function Header({ t, locale }: Props) {
     { id: "contact", label: t.contact },
   ];
   const other: Locale = locale === "en" ? "fr" : "en";
+
+  // Restore the reading position saved by the language switch.
+  useEffect(() => {
+    try {
+      const saved = sessionStorage.getItem(RESTORE_KEY);
+      if (!saved) return;
+      sessionStorage.removeItem(RESTORE_KEY);
+      const { id, ratio, y } = JSON.parse(saved) as { id: string; ratio: number; y: number };
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      const restore = () => {
+        const el = id ? document.getElementById(id) : null;
+        if (!el) return window.scrollTo({ top: y, behavior: "instant" });
+        const box = el.getBoundingClientRect();
+        window.scrollTo({ top: box.top + window.scrollY + ratio * box.height - HEADER, behavior: "instant" });
+      };
+      // Fonts and images change the layout after first paint: restore again once they are in.
+      restore();
+      document.fonts?.ready.then(() => requestAnimationFrame(restore));
+      if (document.readyState === "complete") requestAnimationFrame(restore);
+      else window.addEventListener("load", () => requestAnimationFrame(restore), { once: true });
+    } catch {
+      // Ignore malformed or unavailable storage.
+    }
+  }, []);
 
   // Highlight the section currently in view.
   useEffect(() => {
@@ -59,12 +87,25 @@ export function Header({ t, locale }: Props) {
     };
   }, [open]);
 
+  // Keep the reader exactly where they are when changing language: remember the section
+  // at the top of the screen and how far into it they had scrolled, then restore it on the other page.
   const switchLocale = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    // Keep the reader where they are when changing language.
     e.preventDefault();
+    const anchors = Array.from(document.querySelectorAll<HTMLElement>("main section[id]"));
+    // Texts differ in length between languages, so keep a relative position inside the section.
+    const current = anchors.filter((el) => el.getBoundingClientRect().top <= HEADER).pop();
+    const box = current?.getBoundingClientRect();
+    try {
+      sessionStorage.setItem(
+        RESTORE_KEY,
+        JSON.stringify({ id: current?.id ?? "", ratio: box ? (HEADER - box.top) / box.height : 0, y: window.scrollY }),
+      );
+    } catch {
+      // Storage unavailable: the other page simply opens at the top.
+    }
     // Each locale has its own root layout, so a full page load is required here.
     // eslint-disable-next-line @next/next/no-location-assign-relative-destination
-    window.location.href = `/${other}/${window.location.hash}`;
+    window.location.href = `/${other}/`;
   };
 
   return (
@@ -111,8 +152,9 @@ export function Header({ t, locale }: Props) {
             lang={other}
             onClick={switchLocale}
             title={t.switchLabel}
-            className="rounded-sm px-2.5 py-2 font-mono text-xs tracking-widest text-muted transition-colors hover:text-ink"
+            className="flex items-center gap-2 rounded-full border border-line px-3 py-1.5 font-mono text-xs tracking-widest text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
           >
+            {other === "fr" ? <FlagFR className="h-3 w-[18px] rounded-[2px] ring-1 ring-black/10" /> : <FlagUK className="h-3 w-[24px] rounded-[2px] ring-1 ring-black/10" />}
             {t.switchTo}
             <span className="sr-only"> — {t.switchLabel}</span>
           </a>

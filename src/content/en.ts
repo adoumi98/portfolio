@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Aboubakr Doumi — Cloud & AI Infrastructure Engineer",
+    title: "Aboubakr Doumi — Platform Engineer",
     description:
       "Cloud & DevOps engineer in Grenoble. I build secure, automated AWS and Azure infrastructure with Terraform, Python and PowerShell, and use AI to build it faster and safer. AWS Certified Solutions Architect – Associate.",
     ogLocale: "en_US",
@@ -21,17 +21,17 @@ export const en: Dictionary = {
     switchLabel: "Lire en français",
   },
   hero: {
-    eyebrow: "Cloud & AI Infrastructure Engineer",
+    eyebrow: "Platform Engineer",
     statement: "I build secure, automated cloud infrastructure, and I use AI to build it *faster and safer.*",
     sub: "Cloud & DevOps engineer at Capgemini. I design and run production AWS and Azure environments with Terraform, Python and PowerShell.",
     ctaPrimary: "See the work",
     ctaSecondary: "Get in touch",
     status: "Work-study at Capgemini until Sept 2027",
     spec: [
-      { label: "Role", value: "Cloud & DevOps Engineer, Capgemini" },
-      { label: "Certified", value: "AWS Solutions Architect – Associate" },
-      { label: "Studying", value: "M2 Infrastructure & Cybersecurity, CESI" },
-      { label: "Based in", value: "Grenoble · on-site or hybrid" },
+      { icon: "role", label: "Role", value: "Cloud & DevOps Engineer, Capgemini" },
+      { icon: "cert", label: "Certified", value: "AWS Solutions Architect – Associate" },
+      { icon: "study", label: "Studying", value: "M2 Infrastructure & Cybersecurity, CESI" },
+      { icon: "location", label: "Based in", value: "Grenoble · on-site or hybrid" },
     ],
   },
   about: {
