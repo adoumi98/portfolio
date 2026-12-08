@@ -10,7 +10,7 @@ output "acm_validation_records" {
 
 output "dns_records" {
   description = "External DNS only: records to add at the registrar so the domain reaches the site."
-  value       = local.use_custom_domain && !local.use_route53 ? [
+  value = local.use_custom_domain && !local.use_route53 ? [
     { name = local.www, type = "CNAME", record = "${aws_cloudfront_distribution.site.domain_name}." },
     { name = var.domain_name, type = "permanent web redirect (301)", record = "https://${local.www}" },
   ] : []
