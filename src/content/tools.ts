@@ -1,31 +1,68 @@
 /**
- * Tools shown with their logo. Only tools listed on the LinkedIn profile.
- * Logos: Devicon (MIT) and Simple Icons (CC0) for Claude and Linux; trademarks belong to their owners.
+ * Tools with a logo. Only tools listed on the LinkedIn profile.
+ * Logos: Devicon (MIT), Simple Icons (CC0) and SVG Logos by Gil Barbara (CC0).
+ * Trademarks belong to their owners.
  */
 export type Tool = { name: string; logo: string };
 
-export const tools: Tool[] = [
-  { name: "AWS", logo: "/logos/amazonwebservices.svg" },
-  { name: "Terraform", logo: "/logos/terraform.svg" },
-  { name: "Azure", logo: "/logos/azure.svg" },
-  { name: "Kubernetes", logo: "/logos/kubernetes.svg" },
-  { name: "Docker", logo: "/logos/docker.svg" },
-  { name: "Ansible", logo: "/logos/ansible.svg" },
-  { name: "Python", logo: "/logos/python.svg" },
-  { name: "PowerShell", logo: "/logos/powershell.svg" },
-  { name: "GitHub Actions", logo: "/logos/githubactions.svg" },
-  { name: "GitLab CI", logo: "/logos/gitlab.svg" },
-  { name: "Claude", logo: "/logos/claude.svg" },
-  { name: "Linux", logo: "/logos/linux.svg" },
-  { name: "Bash", logo: "/logos/bash.svg" },
-  { name: "Windows Server", logo: "/logos/windows11.svg" },
-  { name: "C++", logo: "/logos/cplusplus.svg" },
+const L = (file: string) => `/logos/${file}.svg`;
+
+/** The three rows of the scrolling band under the hero. */
+export const bandRows: Tool[][] = [
+  [
+    { name: "AWS", logo: L("amazonwebservices") },
+    { name: "Terraform", logo: L("terraform") },
+    { name: "Azure", logo: L("azure") },
+    { name: "Kubernetes", logo: L("kubernetes") },
+    { name: "Docker", logo: L("docker") },
+    { name: "Ansible", logo: L("ansible") },
+    { name: "GitHub Actions", logo: L("githubactions") },
+    { name: "GitLab CI", logo: L("gitlab") },
+  ],
+  [
+    { name: "Python", logo: L("python") },
+    { name: "PowerShell", logo: L("powershell") },
+    { name: "Bash", logo: L("bash") },
+    { name: "Linux", logo: L("linux") },
+    { name: "Windows Server", logo: L("windows11") },
+    { name: "C++", logo: L("cplusplus") },
+    { name: "Claude", logo: L("claude") },
+    { name: "Claude Code", logo: L("claude-code") },
+    { name: "Zabbix", logo: L("zabbix-mark") },
+  ],
+  [
+    { name: "Lambda", logo: L("aws-lambda") },
+    { name: "Step Functions", logo: L("aws-step-functions") },
+    { name: "EventBridge", logo: L("aws-eventbridge") },
+    { name: "SNS", logo: L("aws-sns") },
+    { name: "ECS Fargate", logo: L("aws-fargate") },
+    { name: "EC2", logo: L("aws-ec2") },
+    { name: "S3", logo: L("aws-s3") },
+    { name: "Glacier", logo: L("aws-glacier") },
+    { name: "IAM", logo: L("aws-iam") },
+    { name: "CloudWatch", logo: L("aws-cloudwatch") },
+    { name: "CloudFront", logo: L("aws-cloudfront") },
+  ],
 ];
 
-const byName = new Map(tools.map((t) => [t.name.toLowerCase(), t.logo]));
-byName.set("claude code", "/logos/claude.svg");
+const logos = new Map<string, string>();
+for (const row of bandRows) for (const t of row) logos.set(t.name.toLowerCase(), t.logo);
 
-/** Logo for a skill or group label, if one exists. */
+// Other labels used in the skills cards and the architecture diagrams.
+const aliases: Record<string, string> = {
+  "s3 · glacier": "glacier",
+  "s3 → glacier": "glacier",
+  "zabbix server": "zabbix",
+  "serveur zabbix": "zabbix",
+  "zabbix agent 2": "zabbix",
+  "linux hosts": "linux",
+  "hôtes linux": "linux",
+  "windows hosts": "windows server",
+  "hôtes windows": "windows server",
+};
+
+/** Logo path for a label, if a brand logo exists. */
 export function logoFor(label: string): string | undefined {
-  return byName.get(label.toLowerCase());
+  const key = label.toLowerCase();
+  return logos.get(key) ?? logos.get(aliases[key] ?? "");
 }

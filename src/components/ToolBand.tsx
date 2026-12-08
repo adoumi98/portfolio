@@ -1,4 +1,4 @@
-import { tools, type Tool } from "@/content/tools";
+import { bandRows, type Tool } from "@/content/tools";
 
 function Tile({ tool }: { tool: Tool }) {
   return (
@@ -18,8 +18,7 @@ function Tile({ tool }: { tool: Tool }) {
  * row is hidden from assistive technology.
  */
 export function ToolBand({ label }: { label: string }) {
-  const half = Math.ceil(tools.length / 2);
-  const rows = [tools.slice(0, half), tools.slice(half)];
+  const rows = bandRows;
 
   return (
     <section aria-label={label} className="tool-band border-t border-line py-10 md:py-14">
@@ -27,7 +26,7 @@ export function ToolBand({ label }: { label: string }) {
       <div className="space-y-3">
         {rows.map((row, r) => (
           <div key={r} className="marquee-mask overflow-hidden">
-            <div className={`marquee-track flex w-max gap-3 ${r === 1 ? "marquee-reverse" : ""}`}>
+            <div className={`marquee-track flex w-max gap-3 ${r === 1 ? "marquee-reverse" : r === 2 ? "marquee-slow" : ""}`}>
               <ul className="flex gap-3">
                 {row.map((t) => (
                   <Tile key={t.name} tool={t} />

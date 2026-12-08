@@ -90,7 +90,7 @@ Pull requests run the checks only.
 
 ## Logos
 
-Tool logos in `public/logos/` come from [Devicon](https://devicon.dev) (MIT) and [Simple Icons](https://simpleicons.org) (CC0, Claude and Linux). The list lives in `src/content/tools.ts`. Trademarks belong to their owners.
+Tool logos in `public/logos/` come from [Devicon](https://devicon.dev) (MIT), [Simple Icons](https://simpleicons.org) (CC0) and [SVG Logos](https://github.com/gilbarbara/logos) (CC0: AWS services, Zabbix, Claude Code). Concepts without a brand logo use [Lucide](https://lucide.dev) icons. The list lives in `src/content/tools.ts`, the label → icon mapping in `src/components/ToolIcon.tsx`. Trademarks belong to their owners.
 
 ## Content sources
 

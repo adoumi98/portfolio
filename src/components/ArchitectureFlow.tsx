@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import type { DiagramNode } from "@/content/types";
+import { ToolIcon } from "./ToolIcon";
 
 /**
  * A compact left-to-right architecture flow. On small screens it reads top to bottom.
@@ -15,8 +16,11 @@ export function ArchitectureFlow({ nodes, label }: { nodes: DiagramNode[]; label
         {nodes.map((node, i) => (
           <li key={node.label} className="flex flex-col items-stretch md:flex-1 md:flex-row md:items-center">
             <div className="flex items-baseline justify-between gap-3 rounded-md border border-line bg-paper px-3.5 py-2 md:block md:min-w-0 md:py-3 md:flex-1">
-              <p className="truncate text-sm font-medium text-ink">{node.label}</p>
-              {node.detail ? <p className="truncate font-mono text-[11px] text-muted">{node.detail}</p> : null}
+              <div className="flex min-w-0 items-center gap-2">
+                <ToolIcon label={node.label} />
+                <p className="truncate text-sm font-medium text-ink">{node.label}</p>
+              </div>
+              {node.detail ? <p className="truncate font-mono text-[11px] text-muted md:mt-1">{node.detail}</p> : null}
             </div>
             {i < nodes.length - 1 ? (
               <div aria-hidden="true" className="relative mx-auto h-3 w-px overflow-hidden bg-line md:mx-0 md:h-px md:w-6 md:flex-none lg:w-8">

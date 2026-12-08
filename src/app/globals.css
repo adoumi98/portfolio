@@ -106,6 +106,7 @@ body {
 }
 .marquee-track { animation: marquee 40s linear infinite; }
 .marquee-reverse { animation-direction: reverse; animation-duration: 46s; }
+.marquee-slow { animation-duration: 52s; }
 .tool-band:hover .marquee-track { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {
