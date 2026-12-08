@@ -8,7 +8,6 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { News } from "@/components/News";
 import { NavyGlows } from "@/components/ScrollFx";
-import { SoundEffects } from "@/components/SoundEffects";
 import { Skills } from "@/components/Skills";
 import { ToolBand } from "@/components/ToolBand";
 import { Work } from "@/components/Work";
@@ -29,8 +28,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       >
         {t.skip}
       </a>
-      <Header t={t.nav} sound={t.sound} locale={locale} />
-      <SoundEffects />
+      <Header t={t.nav} locale={locale} />
       <main id="main" className="theme-navy relative isolate">
         <NavyGlows />
         <Hero t={t.hero} />

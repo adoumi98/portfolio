@@ -308,5 +308,4 @@ export const fr: Dictionary = {
   footer: {
     top: "Haut de page",
   },
-  sound: { on: "Activer les sons de l’interface", off: "Couper les sons de l’interface" },
 };

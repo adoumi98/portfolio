@@ -8,15 +8,14 @@ import { site } from "@/lib/site";
 import { CloudMark } from "./CloudMark";
 import { FlagFR, FlagUK } from "./Flags";
 import { ScrollProgress, ScrollTilt } from "./ScrollFx";
-import { SoundToggle } from "./SoundEffects";
 import { GitHubIcon, LinkedInIcon } from "./icons";
 
-type Props = { t: Dictionary["nav"]; sound: Dictionary["sound"]; locale: Locale };
+type Props = { t: Dictionary["nav"]; locale: Locale };
 
 const RESTORE_KEY = "portfolio-scroll-restore";
 const HEADER = 64; // sticky header height in px
 
-export function Header({ t, sound, locale }: Props) {
+export function Header({ t, locale }: Props) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string>("");
   const [scrolled, setScrolled] = useState(false);
@@ -155,7 +154,6 @@ export function Header({ t, sound, locale }: Props) {
         </nav>
 
         <div className="flex items-center gap-1">
-          <SoundToggle labels={sound} />
           <a
             href={`/${other}/`}
             hrefLang={other}

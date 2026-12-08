@@ -99,5 +99,4 @@ export type Dictionary = {
     elsewhere: string;
   };
   footer: { top: string };
-  sound: { on: string; off: string };
 };
