@@ -83,9 +83,14 @@ jobs:
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
+          HOOK=$(printf '%s' "$HOOK" | tr -d '[:space:]')  # tolerate a pasted space or newline
           if [ -z "$HOOK" ]; then
             echo "::notice::VERCEL_DEPLOY_HOOK is not set, nothing to trigger."
             exit 0
           fi
+          case "$HOOK" in
+            https://api.vercel.com/v1/integrations/deploy/*) ;;
+            *) echo "::error::VERCEL_DEPLOY_HOOK must start with https://api.vercel.com/v1/integrations/deploy/ (got ${#HOOK} characters)."; exit 1 ;;
+          esac
           curl --fail --silent --show-error --max-time 30 -X POST "$HOOK" > /dev/null
           echo "Vercel rebuild requested."
