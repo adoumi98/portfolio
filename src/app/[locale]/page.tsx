@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Skills } from "@/components/Skills";
+import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { ToolBand } from "@/components/ToolBand";
 import { Work } from "@/components/Work";
 import { getDictionary } from "@/content";
@@ -39,6 +40,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Contact t={t.contact} />
       </main>
       <Footer t={t.footer} />
+      <ThemeSwitcher t={t.theme} />
     </>
   );
 }

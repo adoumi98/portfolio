@@ -88,4 +88,5 @@ export type Dictionary = {
     elsewhere: string;
   };
   footer: { top: string };
+  theme: { label: string; options: { ink: string; navy: string; violet: string } };
 };

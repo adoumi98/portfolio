@@ -4,6 +4,7 @@ import "../globals.css";
 import { getDictionary } from "@/content";
 import { fontVars } from "@/lib/fonts";
 import { isLocale, locales, site } from "@/lib/site";
+import { themeBootScript } from "@/lib/theme";
 
 export const dynamicParams = false;
 
@@ -70,8 +71,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   };
 
   return (
-    <html lang={locale}>
+    <html lang={locale} suppressHydrationWarning>
       <body className={`${fontVars} antialiased`}>
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
       </body>

@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Design tokens. Light: warm paper + ink, one mauve accent.
+ * Design tokens. Light: warm paper + ink, one mauve accent (default "ink" theme).
  * Dark follows the OS preference.
  */
 :root {
@@ -27,6 +27,54 @@
     --accent: #c9a3d8;
     --accent-soft: #2a1f30;
     --focus: #c9a3d8;
+  }
+}
+
+/*
+ * Colour themes for comparison (switcher at the bottom right).
+ * "ink" is the default above; navy and violet replace the near-black.
+ */
+:root[data-theme="navy"] {
+  --ink: #14213d;
+  --ink-2: #34405a;
+  --muted: #5d6577;
+  --line: #d6d6d6;
+  --accent: #3a5ba0;
+  --accent-soft: #dde5f4;
+  --focus: #3a5ba0;
+}
+:root[data-theme="violet"] {
+  --ink: #2a1638;
+  --ink-2: #4a3a58;
+  --muted: #6b6274;
+  --line: #ddd4d8;
+  --accent: #7b4a8f;
+  --accent-soft: #ece2ef;
+  --focus: #7b4a8f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="navy"] {
+    --paper: #0c1528;
+    --paper-2: #121d34;
+    --ink: #e9ecf3;
+    --ink-2: #c2c8d6;
+    --muted: #8c96aa;
+    --line: #243150;
+    --accent: #9db4ec;
+    --accent-soft: #1b2847;
+    --focus: #9db4ec;
+  }
+  :root[data-theme="violet"] {
+    --paper: #150d1c;
+    --paper-2: #1e1428;
+    --ink: #efe9f3;
+    --ink-2: #cfc4d6;
+    --muted: #9a8fa5;
+    --line: #34263f;
+    --accent: #cda6dd;
+    --accent-soft: #2c1d38;
+    --focus: #cda6dd;
   }
 }
 
