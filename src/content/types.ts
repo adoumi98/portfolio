@@ -31,7 +31,7 @@ export type Role = {
 export type Dictionary = {
   meta: { title: string; description: string; ogLocale: string };
   skip: string;
-  nav: { about: string; work: string; experience: string; skills: string; credentials: string; contact: string; menu: string; close: string; switchTo: string; switchLabel: string };
+  nav: { about: string; work: string; experience: string; skills: string; credentials: string; news: string; contact: string; menu: string; close: string; switchTo: string; switchLabel: string };
   hero: {
     eyebrow: string;
     statement: string;
@@ -79,6 +79,16 @@ export type Dictionary = {
     eduTitle: string;
     education: { degree: string; school: string; period: string; detail: string; logo?: string }[];
   };
+  news: {
+    kicker: string;
+    title: string;
+    intro: string;
+    tabsLabel: string;
+    tabs: { all: string; cloud: string; tech: string; security: string };
+    updated: string;
+    empty: string;
+    opens: string;
+  };
   contact: {
     kicker: string;
     title: string;
@@ -89,4 +99,5 @@ export type Dictionary = {
     elsewhere: string;
   };
   footer: { top: string };
+  sound: { on: string; off: string };
 };

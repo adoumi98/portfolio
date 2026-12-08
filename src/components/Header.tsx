@@ -7,14 +7,16 @@ import type { Locale } from "@/lib/site";
 import { site } from "@/lib/site";
 import { CloudMark } from "./CloudMark";
 import { FlagFR, FlagUK } from "./Flags";
+import { ScrollProgress, ScrollTilt } from "./ScrollFx";
+import { SoundToggle } from "./SoundEffects";
 import { GitHubIcon, LinkedInIcon } from "./icons";
 
-type Props = { t: Dictionary["nav"]; locale: Locale };
+type Props = { t: Dictionary["nav"]; sound: Dictionary["sound"]; locale: Locale };
 
 const RESTORE_KEY = "portfolio-scroll-restore";
 const HEADER = 64; // sticky header height in px
 
-export function Header({ t, locale }: Props) {
+export function Header({ t, sound, locale }: Props) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string>("");
   const [scrolled, setScrolled] = useState(false);
@@ -25,6 +27,7 @@ export function Header({ t, locale }: Props) {
     { id: "experience", label: t.experience },
     { id: "skills", label: t.skills },
     { id: "credentials", label: t.credentials },
+    { id: "news", label: t.news },
     { id: "contact", label: t.contact },
   ];
   const other: Locale = locale === "en" ? "fr" : "en";
@@ -55,7 +58,7 @@ export function Header({ t, locale }: Props) {
 
   // Highlight the section currently in view.
   useEffect(() => {
-    const sections = ["about", "work", "ai", "experience", "skills", "credentials", "contact"]
+    const sections = ["about", "work", "ai", "experience", "skills", "credentials", "news", "contact"]
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => el !== null);
     const observer = new IntersectionObserver(
@@ -118,7 +121,9 @@ export function Header({ t, locale }: Props) {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a href={`/${locale}/#top`} className="group flex items-baseline gap-2">
           <span className="flex items-center gap-1.5 self-center" aria-hidden="true">
-            <CloudMark className="h-7 w-10" />
+            <ScrollTilt>
+              <CloudMark className="h-7 w-10" />
+            </ScrollTilt>
             <span className="font-display text-2xl italic leading-none">ad</span>
           </span>
           <span className="sr-only sm:hidden">{site.name}</span>
@@ -150,6 +155,7 @@ export function Header({ t, locale }: Props) {
         </nav>
 
         <div className="flex items-center gap-1">
+          <SoundToggle labels={sound} />
           <a
             href={`/${other}/`}
             hrefLang={other}
@@ -192,6 +198,8 @@ export function Header({ t, locale }: Props) {
           </button>
         </div>
       </div>
+
+      <ScrollProgress />
 
       <nav
         id="mobile-nav"

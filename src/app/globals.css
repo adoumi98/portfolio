@@ -141,13 +141,17 @@ body {
   --deep: #0a1328;
   --on-deep: #eef1f7;
   color: var(--ink);
+  background: var(--paper);
+}
+
+/* Glow layer of the navy body, moved by NavyGlows (parallax). */
+.navy-glows {
   background:
-    radial-gradient(55% 32% at 88% 2%, rgb(125 211 252 / 0.16), transparent 70%),
-    radial-gradient(45% 28% at 6% 22%, rgb(70 110 200 / 0.30), transparent 70%),
-    radial-gradient(50% 25% at 92% 48%, rgb(99 102 241 / 0.24), transparent 70%),
-    radial-gradient(45% 25% at 4% 72%, rgb(70 110 200 / 0.24), transparent 70%),
-    radial-gradient(55% 22% at 80% 94%, rgb(125 211 252 / 0.14), transparent 70%),
-    var(--paper);
+    radial-gradient(45% 18% at 88% 4%, rgb(125 211 252 / 0.16), transparent 70%),
+    radial-gradient(40% 16% at 6% 20%, rgb(70 110 200 / 0.30), transparent 70%),
+    radial-gradient(45% 16% at 92% 45%, rgb(99 102 241 / 0.24), transparent 70%),
+    radial-gradient(40% 16% at 4% 70%, rgb(70 110 200 / 0.24), transparent 70%),
+    radial-gradient(50% 16% at 80% 94%, rgb(125 211 252 / 0.14), transparent 70%);
 }
 
 /* Frosted glass surfaces */

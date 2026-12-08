@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "news": "node scripts/fetch-news.mjs",
+    "prebuild": "node scripts/fetch-news.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

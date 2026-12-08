@@ -14,6 +14,7 @@ export const en: Dictionary = {
     experience: "Experience",
     skills: "Skills",
     credentials: "Credentials",
+    news: "News",
     contact: "Contact",
     menu: "Open menu",
     close: "Close menu",
@@ -285,8 +286,18 @@ export const en: Dictionary = {
       },
     ],
   },
+  news: {
+    kicker: "07 — IT news",
+    title: "What I am reading.",
+    intro: "The latest headlines from the sources I follow on cloud, DevOps and security. Refreshed every day, each link opens the original article.",
+    tabsLabel: "Filter the news",
+    tabs: { all: "All", cloud: "Cloud & DevOps", tech: "Tech (FR)", security: "Security" },
+    updated: "Updated",
+    empty: "No headlines right now.",
+    opens: "opens in a new tab",
+  },
   contact: {
-    kicker: "07 — Contact",
+    kicker: "08 — Contact",
     title: "Let’s talk infrastructure.",
     body: "I complete my work-study Master’s at Capgemini in September 2027. To talk about what comes next, email is the easiest way to reach me.",
     emailCta: "Email me",
@@ -297,4 +308,5 @@ export const en: Dictionary = {
   footer: {
     top: "Back to top",
   },
+  sound: { on: "Turn interface sounds on", off: "Turn interface sounds off" },
 };

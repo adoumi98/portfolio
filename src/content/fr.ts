@@ -14,6 +14,7 @@ export const fr: Dictionary = {
     experience: "Expérience",
     skills: "Compétences",
     credentials: "Diplômes",
+    news: "Actus",
     contact: "Contact",
     menu: "Ouvrir le menu",
     close: "Fermer le menu",
@@ -285,8 +286,18 @@ export const fr: Dictionary = {
       },
     ],
   },
+  news: {
+    kicker: "07 — Actualités IT",
+    title: "Ce que je lis.",
+    intro: "Les derniers titres des sources que je suis sur le cloud, le DevOps et la sécurité. Mis à jour chaque jour, chaque lien ouvre l’article d’origine.",
+    tabsLabel: "Filtrer les actualités",
+    tabs: { all: "Tout", cloud: "Cloud & DevOps", tech: "Tech FR", security: "Cybersécurité" },
+    updated: "Mis à jour le",
+    empty: "Aucun titre pour le moment.",
+    opens: "s’ouvre dans un nouvel onglet",
+  },
   contact: {
-    kicker: "07 — Contact",
+    kicker: "08 — Contact",
     title: "Parlons infrastructure.",
     body: "Je termine mon Master en alternance chez Capgemini en septembre 2027. Pour échanger sur la suite, le plus simple reste l’email.",
     emailCta: "M’écrire",
@@ -297,4 +308,5 @@ export const fr: Dictionary = {
   footer: {
     top: "Haut de page",
   },
+  sound: { on: "Activer les sons de l’interface", off: "Couper les sons de l’interface" },
 };

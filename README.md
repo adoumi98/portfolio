@@ -124,6 +124,14 @@ Pull requests run the checks only.
 
 Tool logos in `public/logos/` come from [Devicon](https://devicon.dev) (MIT), [Simple Icons](https://simpleicons.org) (CC0) and [SVG Logos](https://github.com/gilbarbara/logos) (CC0: AWS services, Zabbix, Claude Code). Concepts without a brand logo use [Lucide](https://lucide.dev) icons. The AWS Certified Solutions Architect – Associate badge (`public/badges/aws-saa.png`) is the image Credly issued with the certification. Organisation logos in `public/orgs/`: Google (SVG Logos, CC0); Capgemini and Université Grenoble Alpes (Wikimedia Commons, public domain; UGA rasterised to PNG); CESI ("Cesi RVB.jpg", Wikimedia Commons, CC BY-SA 4.0, cropped). The list lives in `src/content/tools.ts`, the label → icon mapping in `src/components/ToolIcon.tsx`. Trademarks belong to their owners.
 
+## IT news
+
+`scripts/fetch-news.mjs` runs before every build (`npm run news` to run it alone) and writes `src/content/news.json`
+from public RSS feeds: AWS, Azure, HashiCorp, Kubernetes, CNCF, Le Monde Informatique, LeMagIT, ZDNet France,
+CERT-FR, The Hacker News, BleepingComputer. Only titles, links, source names and dates are kept; each card links to
+the original article. A failing feed is skipped, and the committed `news.json` is the fallback. The deploy workflow
+rebuilds the site every day at 06:00 UTC so the headlines stay fresh.
+
 ## Content sources
 
 Every statement on the site comes from the public LinkedIn profile (headline, About, experience, education,

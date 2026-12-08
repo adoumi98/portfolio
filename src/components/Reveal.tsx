@@ -11,7 +11,7 @@ type Props = {
   "aria-labelledby"?: string;
 };
 
-/** Fades content in once as it enters the viewport. Static when reduced motion is requested. */
+/** Fades content in each time it enters the viewport, scrolling down or back up. Static when reduced motion is requested. */
 export function Reveal({ children, delay = 0, className, as = "div", "aria-labelledby": labelledBy }: Props) {
   const reduce = useReducedMotion();
   const Tag = motion[as];
@@ -25,7 +25,7 @@ export function Reveal({ children, delay = 0, className, as = "div", "aria-label
       aria-labelledby={labelledBy}
       initial={{ opacity: 0, y: 14 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+      viewport={{ once: false, amount: 0.15 }}
       transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
