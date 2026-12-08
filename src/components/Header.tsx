@@ -117,10 +117,7 @@ export function Header({ t, locale }: Props) {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a href={`/${locale}/#top`} className="group flex items-baseline gap-2">
-          <span className="flex items-center gap-1.5 self-center" aria-hidden="true">
-            <CloudMark className="h-6 w-9 transition-transform duration-300 group-hover:-translate-y-0.5" />
-            <span className="font-display text-2xl italic leading-none">ad</span>
-          </span>
+          <CloudMark className="h-8 w-12 self-center transition-transform duration-300 group-hover:-translate-y-0.5" />
           <span className="sr-only sm:hidden">{site.name}</span>
           <span className="hidden font-mono text-xs uppercase tracking-[0.16em] text-muted sm:inline">{site.name}</span>
         </a>

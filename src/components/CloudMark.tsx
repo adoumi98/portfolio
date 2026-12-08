@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-// Site mark: a cloud carrying a small infrastructure path (two nodes joined by a route).
+// Site mark: a cloud carrying the initials.
 export function CloudMark({ className }: { className?: string }) {
   const id = useId();
   return (
@@ -13,9 +13,9 @@ export function CloudMark({ className }: { className?: string }) {
       </defs>
       <path d="M13 30h22.5a8.5 8.5 0 0 0 1.6-16.85A12 12 0 0 0 14.2 10.4 9.8 9.8 0 0 0 13 30Z" fill={`url(#${id})`} />
       <path d="M15.2 12.6a10 10 0 0 1 17.6 1.9" fill="none" stroke="#fff" strokeOpacity=".45" strokeWidth="1.1" strokeLinecap="round" />
-      <path d="M17 24h5l3-5h6" fill="none" stroke="#14213d" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="16" cy="24" r="2" fill="#14213d" />
-      <circle cx="32.5" cy="19" r="2" fill="#14213d" />
+      <text x="24.5" y="25.6" textAnchor="middle" fontSize="14.5" fontStyle="italic" fill="#14213d" className="font-display">
+        ad
+      </text>
     </svg>
   );
 }
