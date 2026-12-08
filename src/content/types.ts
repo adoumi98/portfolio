@@ -72,7 +72,7 @@ export type Dictionary = {
     kicker: string;
     title: string;
     certTitle: string;
-    certs: { name: string; issuer: string; date: string; href?: string; verify: string }[];
+    certs: { name: string; issuer: string; date: string; href?: string; verify: string; badge?: string }[];
     inProgressLabel: string;
     inProgress: string[];
     eduTitle: string;

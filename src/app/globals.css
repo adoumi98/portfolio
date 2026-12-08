@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Design tokens. Light: warm paper + ink, one "operational" green accent.
+ * Design tokens. Light: warm paper + ink, one mauve accent.
  * Dark follows the OS preference.
  */
 :root {
@@ -11,9 +11,9 @@
   --ink-2: #3c4046;
   --muted: #676b72;
   --line: #d9d5ca;
-  --accent: #1d6b48;
-  --accent-soft: #d6e7dc;
-  --focus: #1d6b48;
+  --accent: #6b3f7a;
+  --accent-soft: #ece2ef;
+  --focus: #6b3f7a;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,9 +24,9 @@
     --ink-2: #c4c2bc;
     --muted: #8f9399;
     --line: #2a2e31;
-    --accent: #5cc48f;
-    --accent-soft: #173326;
-    --focus: #5cc48f;
+    --accent: #c9a3d8;
+    --accent-soft: #2a1f30;
+    --focus: #c9a3d8;
   }
 }
 
@@ -106,7 +106,6 @@ body {
 }
 .marquee-track { animation: marquee 40s linear infinite; }
 .marquee-reverse { animation-direction: reverse; animation-duration: 46s; }
-.marquee-slow { animation-duration: 52s; }
 .tool-band:hover .marquee-track { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {

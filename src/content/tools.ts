@@ -7,7 +7,7 @@ export type Tool = { name: string; logo: string };
 
 const L = (file: string) => `/logos/${file}.svg`;
 
-/** The three rows of the scrolling band under the hero. */
+/** The two rows of the scrolling band under the hero: major platforms and tools only. */
 export const bandRows: Tool[][] = [
   [
     { name: "AWS", logo: L("amazonwebservices") },
@@ -27,26 +27,28 @@ export const bandRows: Tool[][] = [
     { name: "Windows Server", logo: L("windows11") },
     { name: "C++", logo: L("cplusplus") },
     { name: "Claude", logo: L("claude") },
-    { name: "Claude Code", logo: L("claude-code") },
     { name: "Zabbix", logo: L("zabbix-mark") },
-  ],
-  [
-    { name: "Lambda", logo: L("aws-lambda") },
-    { name: "Step Functions", logo: L("aws-step-functions") },
-    { name: "EventBridge", logo: L("aws-eventbridge") },
-    { name: "SNS", logo: L("aws-sns") },
-    { name: "ECS Fargate", logo: L("aws-fargate") },
-    { name: "EC2", logo: L("aws-ec2") },
-    { name: "S3", logo: L("aws-s3") },
-    { name: "Glacier", logo: L("aws-glacier") },
-    { name: "IAM", logo: L("aws-iam") },
-    { name: "CloudWatch", logo: L("aws-cloudwatch") },
-    { name: "CloudFront", logo: L("aws-cloudfront") },
   ],
 ];
 
+/** AWS services and products: logos for the skills cards and architecture diagrams, not the band. */
+const moreTools: Tool[] = [
+  { name: "Claude Code", logo: L("claude-code") },
+  { name: "Lambda", logo: L("aws-lambda") },
+  { name: "Step Functions", logo: L("aws-step-functions") },
+  { name: "EventBridge", logo: L("aws-eventbridge") },
+  { name: "SNS", logo: L("aws-sns") },
+  { name: "ECS Fargate", logo: L("aws-fargate") },
+  { name: "EC2", logo: L("aws-ec2") },
+  { name: "S3", logo: L("aws-s3") },
+  { name: "Glacier", logo: L("aws-glacier") },
+  { name: "IAM", logo: L("aws-iam") },
+  { name: "CloudWatch", logo: L("aws-cloudwatch") },
+  { name: "CloudFront", logo: L("aws-cloudfront") },
+];
+
 const logos = new Map<string, string>();
-for (const row of bandRows) for (const t of row) logos.set(t.name.toLowerCase(), t.logo);
+for (const t of [...bandRows.flat(), ...moreTools]) logos.set(t.name.toLowerCase(), t.logo);
 
 // Other labels used in the skills cards and the architecture diagrams.
 const aliases: Record<string, string> = {

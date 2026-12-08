@@ -26,7 +26,7 @@ export function ToolBand({ label }: { label: string }) {
       <div className="space-y-3">
         {rows.map((row, r) => (
           <div key={r} className="marquee-mask overflow-hidden">
-            <div className={`marquee-track flex w-max gap-3 ${r === 1 ? "marquee-reverse" : r === 2 ? "marquee-slow" : ""}`}>
+            <div className={`marquee-track flex w-max gap-3 ${r === 1 ? "marquee-reverse" : ""}`}>
               <ul className="flex gap-3">
                 {row.map((t) => (
                   <Tile key={t.name} tool={t} />

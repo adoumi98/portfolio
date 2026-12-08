@@ -66,10 +66,16 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
               <dt className="sr-only">Status</dt>
               <dd>{t.status}</dd>
             </div>
-            {t.spec.map((row) => (
+            {t.spec.map((row, i) => (
               <div key={row.label} className="grid grid-cols-[6.5rem_1fr] gap-3 border-b border-line px-5 py-3.5 last:border-b-0">
                 <dt className="text-muted">{row.label}</dt>
-                <dd className="text-ink">{row.value}</dd>
+                <dd className="flex items-center gap-2.5 text-ink">
+                  {i === 1 ? (
+                    // eslint-disable-next-line @next/next/no-img-element -- static export, image already sized
+                    <img src="/badges/aws-saa.png" alt="" width={32} height={32} className="size-8 shrink-0" />
+                  ) : null}
+                  {row.value}
+                </dd>
               </div>
             ))}
           </dl>

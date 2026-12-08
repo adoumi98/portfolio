@@ -251,6 +251,7 @@ export const fr: Dictionary = {
         issuer: "Amazon Web Services",
         date: "sept. 2026 · valide jusqu’en sept. 2029",
         href: "https://www.credly.com/badges/94753b27-1479-4f23-8f6c-0d8fd42b80d6",
+        badge: "/badges/aws-saa.png",
         verify: "Vérifier sur Credly",
       },
       {
