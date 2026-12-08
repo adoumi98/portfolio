@@ -11,7 +11,7 @@ and deployment by GitHub Actions over OIDC (no stored AWS keys).
 | Site | Next.js 16 (App Router, static export), TypeScript, Tailwind CSS 4, Framer Motion, Lucide |
 | Fonts | IBM Plex Sans / Plex Mono, Instrument Serif (self-hosted by `next/font`) |
 | Hosting | S3 (private, versioned, encrypted) + CloudFront (OAC, HTTP/3, security headers) |
-| Optional domain | ACM certificate (us-east-1) + Route 53 aliases, `www` → apex redirect |
+| Optional domain | ACM certificate (us-east-1); DNS at the registrar (OVH, site on `www`) or in Route 53 (site on the apex) |
 | CI/CD | GitHub Actions: lint, build, `terraform validate`, deploy with an OIDC-assumed least-privilege role |
 
 ## Structure
@@ -46,11 +46,11 @@ npx serve out        # preview the production build
 
 ### 1. Create the infrastructure (once)
 
-Requires Terraform ≥ 1.6 and AWS credentials with admin rights on the target account.
+Requires Terraform ≥ 1.9 and AWS credentials with admin rights on the target account.
 
 ```bash
 cd infra
-cp terraform.tfvars.example terraform.tfvars   # set region, optional domain
+cp terraform.tfvars.example terraform.tfvars   # set region, optional domain (see below)
 terraform init
 terraform apply
 ```
@@ -58,6 +58,38 @@ terraform apply
 Outputs: `site_url`, `bucket_name`, `cloudfront_distribution_id`, `deploy_role_arn`, `aws_region`.
 
 If your account already has the GitHub OIDC provider, set `create_github_oidc_provider = false`.
+
+#### Custom domain with the DNS at the registrar (OVH)
+
+The cheapest setup: the domain and its DNS stay at OVH, no Route 53 hosted zone. A registrar cannot point
+the apex (`example.fr`) at CloudFront, so the site is served on `www.example.fr` and OVH redirects the apex to it.
+
+1. In `terraform.tfvars`, set `domain_name = "example.fr"` (leave `dns_provider` at its default, `external`).
+2. Request the HTTPS certificate alone, and read the validation record it needs:
+
+   ```bash
+   terraform apply -target=aws_acm_certificate.site
+   terraform output acm_validation_records
+   ```
+
+3. In the OVH Control Panel → **Web Cloud → Domain names → example.fr → DNS zone → Add an entry → CNAME**:
+   sub-domain = the `name` above without the trailing `.example.fr.`, target = the `record` value (keep its final dot).
+4. Create everything else. The apply waits until ACM sees that record (usually a few minutes, up to 2 h):
+
+   ```bash
+   terraform apply
+   terraform output dns_records
+   ```
+
+5. Back in the OVH DNS zone, add the records listed by `dns_records`:
+   - **CNAME** `www` → the CloudFront domain (e.g. `d1234abcd.cloudfront.net.`);
+   - **Redirection** (OVH: *Web Cloud → Domain names → example.fr → Redirection*), permanent visible 301 of
+     `example.fr` to `https://www.example.fr`. If OVH added an A record on the apex for its default page, the
+     redirection wizard replaces it.
+
+`site_url` then reads `https://www.example.fr`. Note: OVH's redirection answers over plain HTTP, so type the
+apex without `https://`, or share the `www` address. With `dns_provider = "route53"` and a `hosted_zone_id`,
+Terraform creates all the records itself and serves the apex directly instead.
 
 ### 2. Configure GitHub
 

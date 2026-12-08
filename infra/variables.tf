@@ -34,14 +34,30 @@ variable "domain_name" {
   default     = ""
 }
 
+variable "dns_provider" {
+  description = <<-EOT
+    Where the DNS of domain_name is managed.
+    "external" (e.g. OVH): Terraform creates no DNS record. The site is served on www.<domain>, and the
+    records to add by hand are given by the acm_validation_records and dns_records outputs.
+    "route53": Terraform creates every record in hosted_zone_id, and the site is served on the apex domain.
+  EOT
+  type        = string
+  default     = "external"
+
+  validation {
+    condition     = contains(["external", "route53"], var.dns_provider)
+    error_message = "dns_provider must be \"external\" or \"route53\"."
+  }
+}
+
 variable "hosted_zone_id" {
-  description = "Route 53 hosted zone ID for domain_name. Required when domain_name is set."
+  description = "Route 53 hosted zone ID for domain_name. Required only when dns_provider is \"route53\"."
   type        = string
   default     = ""
 
   validation {
-    condition     = var.domain_name == "" || var.hosted_zone_id != ""
-    error_message = "hosted_zone_id is required when domain_name is set."
+    condition     = var.domain_name == "" || var.dns_provider != "route53" || var.hosted_zone_id != ""
+    error_message = "hosted_zone_id is required when domain_name is set and dns_provider is \"route53\"."
   }
 }
 

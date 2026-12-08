@@ -1,6 +1,19 @@
 output "site_url" {
   description = "Public URL of the site. Use it as the SITE_URL GitHub variable."
-  value       = local.use_custom_domain ? "https://${var.domain_name}" : "https://${aws_cloudfront_distribution.site.domain_name}"
+  value       = local.use_custom_domain ? "https://${local.canonical_host}" : "https://${aws_cloudfront_distribution.site.domain_name}"
+}
+
+output "acm_validation_records" {
+  description = "External DNS only: record(s) to add at the registrar so ACM can issue the HTTPS certificate."
+  value       = local.use_custom_domain && !local.use_route53 ? values(local.acm_validation_records) : []
+}
+
+output "dns_records" {
+  description = "External DNS only: records to add at the registrar so the domain reaches the site."
+  value       = local.use_custom_domain && !local.use_route53 ? [
+    { name = local.www, type = "CNAME", record = "${aws_cloudfront_distribution.site.domain_name}." },
+    { name = var.domain_name, type = "permanent web redirect (301)", record = "https://${local.www}" },
+  ] : []
 }
 
 output "bucket_name" {

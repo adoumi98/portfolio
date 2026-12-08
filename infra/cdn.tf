@@ -1,6 +1,13 @@
 locals {
   use_custom_domain = var.domain_name != ""
-  aliases           = local.use_custom_domain ? [var.domain_name, "www.${var.domain_name}"] : []
+  use_route53       = local.use_custom_domain && var.dns_provider == "route53"
+  www               = "www.${var.domain_name}"
+
+  # External DNS (OVH...) cannot point the apex at CloudFront: there, the site lives on www and the
+  # registrar redirects the apex. With Route 53, the apex is the canonical host and www redirects to it.
+  canonical_host = !local.use_custom_domain ? "" : (local.use_route53 ? var.domain_name : local.www)
+  redirect_host  = !local.use_custom_domain ? "" : (local.use_route53 ? local.www : var.domain_name)
+  aliases        = !local.use_custom_domain ? [] : (local.use_route53 ? [var.domain_name, local.www] : [local.www])
 }
 
 resource "aws_cloudfront_origin_access_control" "site" {
@@ -11,12 +18,12 @@ resource "aws_cloudfront_origin_access_control" "site" {
 }
 
 # Maps clean URLs onto the static export: "/en/" -> "/en/index.html", "/en" -> 301 "/en/".
-# Also sends www.<domain> to the apex domain.
+# Also sends the non-canonical host (www or apex) to the canonical one.
 resource "aws_cloudfront_function" "rewrite" {
   name    = "${var.project}-rewrite"
   runtime = "cloudfront-js-2.0"
   publish = true
-  code    = templatefile("${path.module}/functions/rewrite.js.tftpl", { apex = var.domain_name })
+  code    = templatefile("${path.module}/functions/rewrite.js.tftpl", { canonical = local.canonical_host, redirect = local.redirect_host })
 }
 
 data "aws_cloudfront_cache_policy" "optimized" {
