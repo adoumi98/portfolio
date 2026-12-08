@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Light: warm paper + ink, one "operational" green accent.
+ * Dark follows the OS preference.
+ */
+:root {
+  --paper: #f4f2ec;
+  --paper-2: #ebe8df;
+  --ink: #15171a;
+  --ink-2: #3c4046;
+  --muted: #676b72;
+  --line: #d9d5ca;
+  --accent: #1d6b48;
+  --accent-soft: #d6e7dc;
+  --focus: #1d6b48;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1112;
+    --paper-2: #171a1c;
+    --ink: #eceae4;
+    --ink-2: #c4c2bc;
+    --muted: #8f9399;
+    --line: #2a2e31;
+    --accent: #5cc48f;
+    --accent-soft: #173326;
+    --focus: #5cc48f;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+  --font-display: var(--font-instrument);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Faint engineering grid behind the hero */
+.grid-bg {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 70% at 30% 30%, #000 30%, transparent 75%);
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.status-dot { animation: pulse-dot 2.4s ease-in-out infinite; }
+
+@keyframes travel {
+  from { transform: translateX(0); }
+  to { transform: translateX(var(--travel, 100%)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-dot { animation: none; }
+}

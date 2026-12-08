@@ -1,0 +1,30 @@
+function handler(event) {
+  var request = event.request;
+  var uri = request.uri;
+  var apex = "${apex}";
+  var host = request.headers.host ? request.headers.host.value : "";
+
+  if (apex && host === "www." + apex) {
+    return {
+      statusCode: 301,
+      statusDescription: "Moved Permanently",
+      headers: { location: { value: "https://" + apex + uri } },
+    };
+  }
+
+  if (uri.endsWith("/")) {
+    request.uri = uri + "index.html";
+    return request;
+  }
+
+  var last = uri.substring(uri.lastIndexOf("/") + 1);
+  if (last.indexOf(".") === -1) {
+    return {
+      statusCode: 301,
+      statusDescription: "Moved Permanently",
+      headers: { location: { value: uri + "/" } },
+    };
+  }
+
+  return request;
+}
