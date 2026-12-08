@@ -56,7 +56,7 @@ export function ThemeSwitcher({ t }: { t: Dictionary["theme"] }) {
           aria-pressed={theme === name}
           onClick={() => applyTheme(name)}
           className={`flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
-            theme === name ? "bg-ink text-paper" : "text-ink-2 hover:bg-paper-2"
+            theme === name ? "bg-deep text-on-deep" : "text-ink-2 hover:bg-paper-2"
           }`}
         >
           <span className="size-3 rounded-full ring-1 ring-white/40" style={{ background: swatch[name] }} aria-hidden="true" />

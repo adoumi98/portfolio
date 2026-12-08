@@ -14,6 +14,9 @@
   --accent: #6b3f7a;
   --accent-soft: #ece2ef;
   --focus: #6b3f7a;
+  /* Strong background blocks and the text on them */
+  --deep: #15171a;
+  --on-deep: #f4f2ec;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -27,54 +30,33 @@
     --accent: #c9a3d8;
     --accent-soft: #2a1f30;
     --focus: #c9a3d8;
+    --deep: #eceae4;
+    --on-deep: #0f1112;
   }
 }
 
 /*
  * Colour themes for comparison (switcher at the bottom right).
- * "ink" is the default above; navy and violet replace the near-black.
+ * They change background surfaces only: the deep blocks (contact, footer, buttons, cards)
+ * and, in dark mode, the page background. Text colours stay the same.
  */
-:root[data-theme="navy"] {
-  --ink: #14213d;
-  --ink-2: #34405a;
-  --muted: #5d6577;
-  --line: #d6d6d6;
-  --accent: #3a5ba0;
-  --accent-soft: #dde5f4;
-  --focus: #3a5ba0;
-}
-:root[data-theme="violet"] {
-  --ink: #2a1638;
-  --ink-2: #4a3a58;
-  --muted: #6b6274;
-  --line: #ddd4d8;
-  --accent: #7b4a8f;
-  --accent-soft: #ece2ef;
-  --focus: #7b4a8f;
-}
+:root[data-theme="navy"] { --deep: #14213d; }
+:root[data-theme="violet"] { --deep: #2a1638; }
 
 @media (prefers-color-scheme: dark) {
   :root[data-theme="navy"] {
     --paper: #0c1528;
     --paper-2: #121d34;
-    --ink: #e9ecf3;
-    --ink-2: #c2c8d6;
-    --muted: #8c96aa;
     --line: #243150;
-    --accent: #9db4ec;
-    --accent-soft: #1b2847;
-    --focus: #9db4ec;
+    --deep: #1c2c50;
+    --on-deep: #eceae4;
   }
   :root[data-theme="violet"] {
     --paper: #150d1c;
     --paper-2: #1e1428;
-    --ink: #efe9f3;
-    --ink-2: #cfc4d6;
-    --muted: #9a8fa5;
     --line: #34263f;
-    --accent: #cda6dd;
-    --accent-soft: #2c1d38;
-    --focus: #cda6dd;
+    --deep: #36214a;
+    --on-deep: #eceae4;
   }
 }
 
@@ -87,6 +69,8 @@
   --color-line: var(--line);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
+  --color-deep: var(--deep);
+  --color-on-deep: var(--on-deep);
   --font-sans: var(--font-plex-sans);
   --font-mono: var(--font-plex-mono);
   --font-display: var(--font-instrument);

@@ -36,7 +36,7 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
             <div className="mt-10 flex flex-wrap items-center gap-3">
               <a
                 href="#work"
-                className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium text-paper transition-transform hover:-translate-y-0.5"
+                className="group inline-flex items-center gap-2 rounded-full bg-deep px-6 py-3 text-sm font-medium text-on-deep transition-transform hover:-translate-y-0.5"
               >
                 {t.ctaPrimary}
                 <ArrowDown className="size-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />

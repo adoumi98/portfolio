@@ -18,7 +18,7 @@ export function AiPractice({ t }: { t: Dictionary["ai"] }) {
             ))}
           </ul>
         </Reveal>
-        <Reveal delay={0.08} className="rounded-xl bg-ink p-6 text-paper sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-4 lg:col-start-9">
+        <Reveal delay={0.08} className="rounded-xl bg-deep p-6 text-on-deep sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-4 lg:col-start-9">
           <h3 className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] opacity-70">
             <ShieldCheck className="size-4" aria-hidden="true" /> {t.guardTitle}
           </h3>

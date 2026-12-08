@@ -23,7 +23,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <a
         href="#main"
-        className="sr-only z-50 rounded bg-ink px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-50 rounded bg-deep px-4 py-2 text-on-deep focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         {t.skip}
       </a>
