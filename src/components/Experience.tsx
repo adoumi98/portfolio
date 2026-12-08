@@ -1,5 +1,6 @@
 import type { Dictionary } from "@/content";
 import { Reveal } from "./Reveal";
+import { OrgLogo } from "./OrgLogo";
 import { Section } from "./Section";
 
 export function Experience({ t }: { t: Dictionary["experience"] }) {
@@ -9,6 +10,11 @@ export function Experience({ t }: { t: Dictionary["experience"] }) {
         {t.roles.map((role, i) => (
           <Reveal as="li" key={role.title} delay={i * 0.05} className="grid gap-4 border-t border-line py-10 first:border-t-0 first:pt-0 md:grid-cols-12">
             <div className="md:col-span-3">
+              {role.logo ? (
+                <div className="mb-4">
+                  <OrgLogo src={role.logo} name={role.company} />
+                </div>
+              ) : null}
               <p className="font-mono text-sm text-ink">{role.period}</p>
               <p className="mt-1 text-sm text-muted">{role.place}</p>
             </div>

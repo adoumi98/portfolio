@@ -19,6 +19,7 @@ export type CaseStudy = {
 export type Role = {
   title: string;
   company: string;
+  logo?: string;
   type: string;
   period: string;
   place: string;
@@ -72,11 +73,11 @@ export type Dictionary = {
     kicker: string;
     title: string;
     certTitle: string;
-    certs: { name: string; issuer: string; date: string; href?: string; verify: string; badge?: string }[];
+    certs: { name: string; issuer: string; date: string; href?: string; verify: string; badge?: string; logo?: string }[];
     inProgressLabel: string;
     inProgress: string[];
     eduTitle: string;
-    education: { degree: string; school: string; period: string; detail: string }[];
+    education: { degree: string; school: string; period: string; detail: string; logo?: string }[];
   };
   contact: {
     kicker: string;

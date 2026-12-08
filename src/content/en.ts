@@ -196,6 +196,7 @@ export const en: Dictionary = {
       {
         title: "Cloud & DevOps Engineer",
         company: "Capgemini",
+        logo: "/orgs/capgemini.svg",
         type: "Work-study",
         period: "Sept 2025 – present",
         place: "Montbonnot-Saint-Martin · hybrid",
@@ -213,6 +214,7 @@ export const en: Dictionary = {
       {
         title: "Cloud Security Audit Intern",
         company: "Capgemini",
+        logo: "/orgs/capgemini.svg",
         type: "Internship",
         period: "June – Aug 2025",
         place: "Montbonnot-Saint-Martin · on-site",
@@ -259,6 +261,7 @@ export const en: Dictionary = {
         issuer: "Google",
         date: "Sept 2024",
         href: "https://www.coursera.org/account/accomplishments/records/483SEP6T3H1K",
+        logo: "/orgs/google.svg",
         verify: "Verify on Coursera",
       },
     ],
@@ -269,12 +272,14 @@ export const en: Dictionary = {
       {
         degree: "Master’s (M2), IT Infrastructure & Cybersecurity Management",
         school: "CESI",
+        logo: "/orgs/cesi.jpg",
         period: "2025 – 2027",
         detail: "Work-study with Capgemini. Cloud architecture, operational security, DevOps and observability, IT project management.",
       },
       {
         degree: "Bachelor’s in Computer Science, MIAGE",
         school: "Université Grenoble Alpes",
+        logo: "/orgs/uga.png",
         period: "2021 – 2025",
         detail: "Software development, networks and systems: the technical foundation for my move into the cloud.",
       },

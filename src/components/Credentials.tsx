@@ -1,6 +1,7 @@
 import { ArrowUpRight, Award, GraduationCap } from "lucide-react";
 import type { Dictionary } from "@/content";
 import { Reveal } from "./Reveal";
+import { OrgLogo } from "./OrgLogo";
 import { Section } from "./Section";
 
 export function Credentials({ t }: { t: Dictionary["credentials"] }) {
@@ -17,6 +18,11 @@ export function Credentials({ t }: { t: Dictionary["credentials"] }) {
                 {c.badge ? (
                   // eslint-disable-next-line @next/next/no-img-element -- static export, image already sized
                   <img src={c.badge} alt={`${c.name} badge`} width={112} height={112} loading="lazy" decoding="async" className="size-24 shrink-0 sm:size-28" />
+                ) : c.logo ? (
+                  <span className="grid size-24 shrink-0 place-items-center rounded-2xl bg-white p-5 ring-1 ring-black/5 sm:size-28 sm:p-6">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- static asset in a static export */}
+                    <img src={c.logo} alt={c.issuer} width={64} height={64} loading="lazy" decoding="async" className="size-full object-contain" />
+                  </span>
                 ) : null}
                 <div>
                 <p className="text-lg font-medium leading-snug tracking-tight">{c.name}</p>
@@ -56,6 +62,11 @@ export function Credentials({ t }: { t: Dictionary["credentials"] }) {
             {t.education.map((e, i) => (
               <Reveal as="li" key={e.degree} delay={i * 0.05} className="relative pb-10 pl-7 last:pb-0">
                 <span className="absolute -left-[5px] top-1.5 size-2.5 rounded-full border-2 border-paper bg-accent" aria-hidden="true" />
+                {e.logo ? (
+                  <div className="mb-3">
+                    <OrgLogo src={e.logo} name={e.school} />
+                  </div>
+                ) : null}
                 <p className="font-mono text-sm text-muted">{e.period}</p>
                 <p className="mt-1 text-lg font-medium leading-snug tracking-tight">{e.degree}</p>
                 <p className="text-ink-2">{e.school}</p>
