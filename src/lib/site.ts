@@ -6,7 +6,8 @@
 export const site = {
   name: "Aboubakr Doumi",
   // Set NEXT_PUBLIC_SITE_URL at build time (e.g. https://your-domain.com).
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
+  // An empty value (unset GitHub variable) falls back too.
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
   email: "doumi.aboubakr@gmail.com",
   location: "Grenoble, France",
   links: {
