@@ -88,6 +88,10 @@ Pull requests run the checks only.
 - `prefers-reduced-motion` disables every animation
 - Canonical, hreflang (en/fr/x-default), Open Graph, JSON-LD `Person`, sitemap and robots
 
+## Logos
+
+Tool logos in `public/logos/` come from [Devicon](https://devicon.dev) (MIT) and [Simple Icons](https://simpleicons.org) (CC0, Claude and Linux). The list lives in `src/content/tools.ts`. Trademarks belong to their owners.
+
 ## Content sources
 
 Every statement on the site comes from the public LinkedIn profile (headline, About, experience, education,

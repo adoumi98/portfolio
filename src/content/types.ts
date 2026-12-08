@@ -67,7 +67,7 @@ export type Dictionary = {
     guards: string[];
   };
   experience: { kicker: string; title: string; roles: Role[] };
-  skills: { kicker: string; title: string; groups: { name: string; items: string[] }[] };
+  skills: { kicker: string; title: string; bandLabel: string; groups: { name: string; items: string[] }[] };
   credentials: {
     kicker: string;
     title: string;

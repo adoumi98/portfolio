@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Skills } from "@/components/Skills";
+import { ToolBand } from "@/components/ToolBand";
 import { Work } from "@/components/Work";
 import { getDictionary } from "@/content";
 import { isLocale } from "@/lib/site";
@@ -28,6 +29,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Header t={t.nav} locale={locale} />
       <main id="main">
         <Hero t={t.hero} />
+        <ToolBand label={t.skills.bandLabel} />
         <About t={t.about} />
         <Work t={t.work} />
         <AiPractice t={t.ai} />

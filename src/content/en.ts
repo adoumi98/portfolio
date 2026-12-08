@@ -229,6 +229,7 @@ export const en: Dictionary = {
   skills: {
     kicker: "05 — Skills",
     title: "Tools I use in production.",
+    bandLabel: "Stack I work with",
     groups: [
       { name: "AWS", items: ["Lambda", "Step Functions", "EventBridge", "SNS", "ECS Fargate", "EC2", "S3 · Glacier", "IAM", "CloudWatch"] },
       { name: "Azure", items: ["AKS", "Sentinel", "IAM · RBAC", "MFA"] },
