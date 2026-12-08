@@ -73,24 +73,28 @@ jobs:
       - name: Invalidate CloudFront
         run: aws cloudfront create-invalidation --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*"
 
-  # Vercel only rebuilds on push: on the daily schedule, trigger its Deploy Hook so the IT news refreshes.
-  # Create the hook in Vercel (Settings → Git → Deploy Hooks) and store it as the VERCEL_DEPLOY_HOOK secret.
-  refresh-vercel:
+  # Vercel redeploys on every push to main. On the daily schedule (or a manual run), refresh the IT news
+  # and commit them: that push is what triggers the Vercel rebuild. No deploy hook or secret needed.
+  refresh-news:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: Trigger the Vercel Deploy Hook
-        env:
-          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Fetch the latest headlines
+        run: node scripts/fetch-news.mjs
+      - name: Commit them if they changed
         run: |
-          HOOK=$(printf '%s' "$HOOK" | tr -d '[:space:]')  # tolerate a pasted space or newline
-          if [ -z "$HOOK" ]; then
-            echo "::notice::VERCEL_DEPLOY_HOOK is not set, nothing to trigger."
+          if git diff --quiet -- src/content/news.json; then
+            echo "No new headlines."
             exit 0
           fi
-          case "$HOOK" in
-            https://api.vercel.com/v1/integrations/deploy/*) ;;
-            *) echo "::error::VERCEL_DEPLOY_HOOK must start with https://api.vercel.com/v1/integrations/deploy/ (got ${#HOOK} characters)."; exit 1 ;;
-          esac
-          curl --fail --silent --show-error --max-time 30 -X POST "$HOOK" > /dev/null
-          echo "Vercel rebuild requested."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/news.json
+          git commit -m "Actualités IT du $(date -u +%Y-%m-%d)"
+          git push

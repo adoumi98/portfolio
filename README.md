@@ -48,8 +48,8 @@ npx serve out        # preview the production build
    security headers come from `vercel.json`.
 2. **Settings → Environment Variables**: `NEXT_PUBLIC_SITE_URL` = the production URL (e.g. `https://<project>.vercel.app`),
    used for canonical URLs, hreflang, the sitemap and Open Graph. Redeploy after setting it.
-3. **Daily news refresh**: Settings → Git → Deploy Hooks → create a hook on `main`, then add its URL to the GitHub
-   repository as the secret `VERCEL_DEPLOY_HOOK`. The `refresh-vercel` job calls it every morning (and on manual runs).
+3. **Daily news refresh**: nothing to set up. The `refresh-news` job fetches the headlines every morning and commits
+   `src/content/news.json` when it changed; Vercel redeploys on that push.
 
 ## Deploy to AWS
 
@@ -138,8 +138,8 @@ Tool logos in `public/logos/` come from [Devicon](https://devicon.dev) (MIT), [S
 `scripts/fetch-news.mjs` runs before every build (`npm run news` to run it alone) and writes `src/content/news.json`
 from public RSS feeds: AWS, Azure, HashiCorp, Kubernetes, CNCF, Le Monde Informatique, LeMagIT, ZDNet France,
 CERT-FR, The Hacker News, BleepingComputer. Only titles, links, source names and dates are kept; each card links to
-the original article. A failing feed is skipped, and the committed `news.json` is the fallback. The deploy workflow
-rebuilds the site every day at 06:00 UTC so the headlines stay fresh.
+the original article. A failing feed is skipped, and the committed `news.json` is the fallback. The `refresh-news` job of the
+workflow refreshes and commits them every day at 06:00 UTC, which redeploys the site.
 
 ## Content sources
 
