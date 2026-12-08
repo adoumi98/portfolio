@@ -21,8 +21,9 @@ export function Contact({ t }: { t: Dictionary["contact"] }) {
   };
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="border-t border-line bg-deep text-on-deep">
-      <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 md:py-32">
+    <section id="contact" aria-labelledby="contact-title" className="border-t border-line">
+      <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28">
+        <div className="glass-accent rounded-3xl px-6 py-12 text-on-deep sm:px-12 md:py-16">
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.18em] opacity-60">{t.kicker}</p>
           <h2 id="contact-title" className="mt-6 font-display text-[clamp(3rem,9vw,6.5rem)] leading-[0.95] tracking-tight">
@@ -69,6 +70,7 @@ export function Contact({ t }: { t: Dictionary["contact"] }) {
             <li className="opacity-80">{site.location}</li>
           </ul>
         </Reveal>
+        </div>
       </div>
     </section>
   );

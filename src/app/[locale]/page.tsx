@@ -27,7 +27,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         {t.skip}
       </a>
       <Header t={t.nav} locale={locale} />
-      <main id="main">
+      <main id="main" className="theme-navy">
         <Hero t={t.hero} />
         <ToolBand label={t.skills.bandLabel} />
         <About t={t.about} />

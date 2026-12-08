@@ -23,9 +23,9 @@ export function About({ t }: { t: Dictionary["about"] }) {
           <Reveal>
             <h3 className="mb-6 font-mono text-xs uppercase tracking-[0.16em] text-muted">{t.principlesTitle}</h3>
           </Reveal>
-          <ol className="grid gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-2">
+          <ol className="grid gap-3 sm:grid-cols-2">
             {t.principles.map((p, i) => (
-              <Reveal as="li" key={p.title} delay={i * 0.05} className="bg-paper p-6 sm:p-7">
+              <Reveal as="li" key={p.title} delay={i * 0.05} className="glass rounded-xl p-6 sm:p-7">
                 <span className="font-mono text-xs text-accent">{String(i + 1).padStart(2, "0")}</span>
                 <h4 className="mt-3 text-lg font-medium tracking-tight">{p.title}</h4>
                 <p className="mt-2 leading-relaxed text-ink-2">{p.body}</p>

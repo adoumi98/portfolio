@@ -36,7 +36,7 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
             <div className="mt-10 flex flex-wrap items-center gap-3">
               <a
                 href="#work"
-                className="group inline-flex items-center gap-2 rounded-full bg-deep px-6 py-3 text-sm font-medium text-on-deep transition-transform hover:-translate-y-0.5"
+                className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium text-paper transition-transform hover:-translate-y-0.5"
               >
                 {t.ctaPrimary}
                 <ArrowDown className="size-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
@@ -60,7 +60,7 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
         </div>
 
         <Reveal delay={0.3} className="self-end lg:col-span-4">
-          <dl className="rounded-lg border border-line bg-paper/80 font-mono text-[13px] backdrop-blur-sm">
+          <dl className="glass rounded-xl font-mono text-[13px]">
             <div className="flex items-center gap-2.5 border-b border-line px-5 py-3.5 text-accent">
               <span className="status-dot inline-block size-1.5 rounded-full bg-accent" aria-hidden="true" />
               <dt className="sr-only">Status</dt>

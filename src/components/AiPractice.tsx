@@ -7,7 +7,7 @@ export function AiPractice({ t }: { t: Dictionary["ai"] }) {
   return (
     <Section id="ai" kicker={t.kicker} title={t.title} intro={t.intro}>
       <div className="grid gap-6 md:grid-cols-12">
-        <Reveal className="rounded-xl border border-line p-6 sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-5 lg:col-start-4">
+        <Reveal className="glass rounded-xl p-6 sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-5 lg:col-start-4">
           <h3 className="font-mono text-xs uppercase tracking-[0.14em] text-muted">{t.useTitle}</h3>
           <ul className="mt-5 space-y-3">
             {t.uses.map((u) => (
@@ -18,7 +18,7 @@ export function AiPractice({ t }: { t: Dictionary["ai"] }) {
             ))}
           </ul>
         </Reveal>
-        <Reveal delay={0.08} className="rounded-xl bg-deep p-6 text-on-deep sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-4 lg:col-start-9">
+        <Reveal delay={0.08} className="glass-accent rounded-xl p-6 text-ink sm:p-8 md:col-span-6 md:col-start-4 lg:col-span-4 lg:col-start-9">
           <h3 className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] opacity-70">
             <ShieldCheck className="size-4" aria-hidden="true" /> {t.guardTitle}
           </h3>

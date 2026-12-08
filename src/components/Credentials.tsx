@@ -13,7 +13,7 @@ export function Credentials({ t }: { t: Dictionary["credentials"] }) {
           </h3>
           <ul className="space-y-3">
             {t.certs.map((c, i) => (
-              <Reveal as="li" key={c.name} delay={i * 0.05} className="flex items-start gap-5 rounded-xl border border-line p-6">
+              <Reveal as="li" key={c.name} delay={i * 0.05} className="glass flex items-start gap-5 rounded-xl p-6">
                 {c.badge ? (
                   // eslint-disable-next-line @next/next/no-img-element -- static export, image already sized
                   <img src={c.badge} alt={`${c.name} badge`} width={112} height={112} loading="lazy" decoding="async" className="size-24 shrink-0 sm:size-28" />

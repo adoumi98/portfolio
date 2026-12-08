@@ -9,7 +9,7 @@ export function Work({ t }: { t: Dictionary["work"] }) {
     <Section id="work" kicker={t.kicker} title={t.title} intro={t.intro}>
       <div className="space-y-6">
         {t.items.map((item, idx) => (
-          <Reveal as="article" key={item.id} aria-labelledby={`case-${item.id}`} className="rounded-xl border border-line bg-paper-2/50 p-6 sm:p-8 md:p-10">
+          <Reveal as="article" key={item.id} aria-labelledby={`case-${item.id}`} className="glass rounded-2xl p-6 sm:p-8 md:p-10">
             <header className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-muted">

@@ -15,7 +15,7 @@ export function ArchitectureFlow({ nodes, label }: { nodes: DiagramNode[]; label
       <ol className="flex flex-col items-stretch md:flex-row md:items-center">
         {nodes.map((node, i) => (
           <li key={node.label} className="flex flex-col items-stretch md:flex-1 md:flex-row md:items-center">
-            <div className="flex items-baseline justify-between gap-3 rounded-md border border-line bg-paper px-3.5 py-2 md:block md:min-w-0 md:py-3 md:flex-1">
+            <div className="flex items-baseline justify-between gap-3 rounded-lg border border-line bg-white/5 px-3.5 py-2 md:block md:min-w-0 md:py-3 md:flex-1">
               <div className="flex min-w-0 items-center gap-2">
                 <ToolIcon label={node.label} />
                 <p className="truncate text-sm font-medium text-ink">{node.label}</p>

@@ -69,8 +69,8 @@ export function Header({ t, locale }: Props) {
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-colors duration-300 ${
-        scrolled || open ? "border-b border-line bg-paper" : "border-b border-transparent"
+      className={`sticky top-0 z-40 border-b border-line bg-paper transition-shadow duration-300 ${
+        scrolled || open ? "shadow-[0_6px_20px_-12px_rgb(0_0_0/0.25)]" : ""
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">

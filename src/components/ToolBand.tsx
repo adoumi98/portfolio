@@ -2,7 +2,7 @@ import { bandRows, type Tool } from "@/content/tools";
 
 function Tile({ tool }: { tool: Tool }) {
   return (
-    <li className="flex shrink-0 items-center gap-3 rounded-xl border border-line bg-paper px-4 py-3">
+    <li className="glass flex shrink-0 items-center gap-3 rounded-xl px-4 py-3">
       <span className="grid size-10 place-items-center rounded-lg bg-white p-2 shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/5">
         {/* eslint-disable-next-line @next/next/no-img-element -- static SVG, nothing to optimise */}
         <img src={tool.logo} alt="" width={24} height={24} className="size-6 object-contain" loading="lazy" decoding="async" />
