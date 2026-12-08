@@ -70,7 +70,7 @@ export function Header({ t, locale }: Props) {
   return (
     <header
       className={`sticky top-0 z-40 transition-colors duration-300 ${
-        scrolled || open ? "border-b border-line bg-paper/95 backdrop-blur-md" : "border-b border-transparent"
+        scrolled || open ? "border-b border-line bg-paper" : "border-b border-transparent"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">

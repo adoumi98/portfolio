@@ -289,7 +289,6 @@ export const en: Dictionary = {
     copied: "Copied",
     elsewhere: "Elsewhere",
   },
-  theme: { label: "Colour theme", options: { ink: "Black", navy: "Navy", violet: "Violet" } },
   footer: {
     top: "Back to top",
   },

@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Design tokens. Light: warm paper + ink, one mauve accent (default "ink" theme).
+ * Design tokens. Light: warm paper + ink text, navy background blocks, one mauve accent.
+ * Dark: navy night background, same light text.
  * Dark follows the OS preference.
  */
 :root {
@@ -15,47 +16,22 @@
   --accent-soft: #ece2ef;
   --focus: #6b3f7a;
   /* Strong background blocks and the text on them */
-  --deep: #15171a;
+  --deep: #14213d;
   --on-deep: #f4f2ec;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0f1112;
-    --paper-2: #171a1c;
+    --paper: #0c1528;
+    --paper-2: #121d34;
     --ink: #eceae4;
     --ink-2: #c4c2bc;
     --muted: #8f9399;
-    --line: #2a2e31;
+    --line: #243150;
     --accent: #c9a3d8;
     --accent-soft: #2a1f30;
     --focus: #c9a3d8;
-    --deep: #eceae4;
-    --on-deep: #0f1112;
-  }
-}
-
-/*
- * Colour themes for comparison (switcher at the bottom right).
- * They change background surfaces only: the deep blocks (contact, footer, buttons, cards)
- * and, in dark mode, the page background. Text colours stay the same.
- */
-:root[data-theme="navy"] { --deep: #14213d; }
-:root[data-theme="violet"] { --deep: #2a1638; }
-
-@media (prefers-color-scheme: dark) {
-  :root[data-theme="navy"] {
-    --paper: #0c1528;
-    --paper-2: #121d34;
-    --line: #243150;
     --deep: #1c2c50;
-    --on-deep: #eceae4;
-  }
-  :root[data-theme="violet"] {
-    --paper: #150d1c;
-    --paper-2: #1e1428;
-    --line: #34263f;
-    --deep: #36214a;
     --on-deep: #eceae4;
   }
 }

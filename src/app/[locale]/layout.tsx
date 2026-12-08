@@ -4,7 +4,6 @@ import "../globals.css";
 import { getDictionary } from "@/content";
 import { fontVars } from "@/lib/fonts";
 import { isLocale, locales, site } from "@/lib/site";
-import { themeBootScript } from "@/lib/theme";
 
 export const dynamicParams = false;
 
@@ -15,7 +14,7 @@ export function generateStaticParams() {
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#f4f2ec" },
-    { media: "(prefers-color-scheme: dark)", color: "#0f1112" },
+    { media: "(prefers-color-scheme: dark)", color: "#0c1528" },
   ],
 };
 
@@ -71,9 +70,8 @@ export default async function LocaleLayout({ children, params }: Props) {
   };
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale}>
       <body className={`${fontVars} antialiased`}>
-        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
       </body>

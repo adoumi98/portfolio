@@ -289,7 +289,6 @@ export const fr: Dictionary = {
     copied: "Copiée",
     elsewhere: "Ailleurs",
   },
-  theme: { label: "Couleur du site", options: { ink: "Noir", navy: "Navy", violet: "Violet" } },
   footer: {
     top: "Haut de page",
   },
