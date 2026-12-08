@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, X } from "lucide-react";
+import { Cloud, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { Dictionary } from "@/content";
 import type { Locale } from "@/lib/site";
@@ -116,7 +116,10 @@ export function Header({ t, locale }: Props) {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a href={`/${locale}/#top`} className="group flex items-baseline gap-2">
-          <span className="font-display text-2xl italic leading-none" aria-hidden="true">ad</span>
+          <span className="flex items-center gap-1.5 self-center" aria-hidden="true">
+            <Cloud className="size-6 text-accent transition-transform duration-300 group-hover:-translate-y-0.5" strokeWidth={1.75} />
+            <span className="font-display text-2xl italic leading-none">ad</span>
+          </span>
           <span className="sr-only sm:hidden">{site.name}</span>
           <span className="hidden font-mono text-xs uppercase tracking-[0.16em] text-muted sm:inline">{site.name}</span>
         </a>
