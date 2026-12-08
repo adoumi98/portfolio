@@ -169,3 +169,33 @@ body {
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   backdrop-filter: blur(18px) saturate(150%);
 }
+
+/* Header cloud mark: frosted glass, gentle float, sweeping reflection, signal along the route. */
+.cloud-mark * { transform-box: view-box; }
+.cloud-float { animation: cloud-float 6s ease-in-out infinite; }
+.cloud-glow { animation: cloud-glow 6s ease-in-out infinite; transform-origin: 25px 22px; }
+.cloud-shine { animation: cloud-shine 5s ease-in-out infinite; }
+.cloud-node { animation: cloud-node 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.cloud-node-b { animation-delay: 1.4s; }
+.cloud-signal {
+  offset-path: path("M16 24 H22 L25 19 H32.5");
+  offset-rotate: 0deg;
+  animation: cloud-signal 2.8s cubic-bezier(.45, 0, .25, 1) infinite;
+}
+.group:hover .cloud-signal { animation-duration: 1.2s; }
+@keyframes cloud-float { 50% { transform: translateY(-1.2px); } }
+@keyframes cloud-glow { 50% { opacity: .55; transform: scale(1.08); } }
+@keyframes cloud-shine {
+  0%, 15% { transform: skewX(-20deg) translateX(0); }
+  65%, 100% { transform: skewX(-20deg) translateX(66px); }
+}
+@keyframes cloud-node { 50% { transform: scale(1.25); } }
+@keyframes cloud-signal {
+  0% { offset-distance: 0%; opacity: 0; }
+  12%, 88% { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cloud-float, .cloud-glow, .cloud-shine, .cloud-node { animation: none; }
+  .cloud-signal { display: none; }
+}
