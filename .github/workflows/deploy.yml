@@ -72,3 +72,20 @@ jobs:
         run: aws s3 sync out "s3://${{ vars.S3_BUCKET }}" --delete --exclude "_next/*" --cache-control "public, max-age=0, must-revalidate"
       - name: Invalidate CloudFront
         run: aws cloudfront create-invalidation --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*"
+
+  # Vercel only rebuilds on push: on the daily schedule, trigger its Deploy Hook so the IT news refreshes.
+  # Create the hook in Vercel (Settings → Git → Deploy Hooks) and store it as the VERCEL_DEPLOY_HOOK secret.
+  refresh-vercel:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Vercel Deploy Hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::notice::VERCEL_DEPLOY_HOOK is not set, nothing to trigger."
+            exit 0
+          fi
+          curl --fail --silent --show-error --max-time 30 -X POST "$HOOK" > /dev/null
+          echo "Vercel rebuild requested."

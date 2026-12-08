@@ -34,6 +34,8 @@ export const bandRows: Tool[][] = [
 /** AWS services and products: logos for the skills cards and architecture diagrams, not the band. */
 const moreTools: Tool[] = [
   { name: "Claude Code", logo: L("claude-code") },
+  { name: "GitHub", logo: L("github") },
+  { name: "Vercel", logo: L("vercel") },
   { name: "Lambda", logo: L("aws-lambda") },
   { name: "Step Functions", logo: L("aws-step-functions") },
   { name: "EventBridge", logo: L("aws-eventbridge") },

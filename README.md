@@ -1,8 +1,8 @@
 # Aboubakr Doumi — Portfolio
 
 Bilingual (EN/FR) personal site for a Cloud & AI Infrastructure Engineer.
-A static Next.js site served from a private S3 bucket through CloudFront, with all infrastructure in Terraform
-and deployment by GitHub Actions over OIDC (no stored AWS keys).
+A static Next.js site, currently hosted on Vercel. An AWS target (private S3 bucket behind CloudFront) is ready in
+Terraform, checked on every push and deployable by GitHub Actions over OIDC (no stored AWS keys).
 
 ## Stack
 
@@ -41,6 +41,15 @@ npm run dev          # http://localhost:3000
 npm run build        # static site in ./out
 npx serve out        # preview the production build
 ```
+
+## Deploy to Vercel (current hosting)
+
+1. Import the repository in Vercel (framework preset: Next.js). The static export in `out/` is served as is;
+   security headers come from `vercel.json`.
+2. **Settings → Environment Variables**: `NEXT_PUBLIC_SITE_URL` = the production URL (e.g. `https://<project>.vercel.app`),
+   used for canonical URLs, hreflang, the sitemap and Open Graph. Redeploy after setting it.
+3. **Daily news refresh**: Settings → Git → Deploy Hooks → create a hook on `main`, then add its URL to the GitHub
+   repository as the secret `VERCEL_DEPLOY_HOOK`. The `refresh-vercel` job calls it every morning (and on manual runs).
 
 ## Deploy to AWS
 
