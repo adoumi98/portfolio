@@ -1,40 +1,54 @@
 {
-  "updated": "2026-12-08T19:14:49.370Z",
+  "updated": "2026-12-09T19:55:00.273Z",
   "items": [
+    {
+      "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+      "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+      "source": "HashiCorp",
+      "category": "cloud",
+      "date": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-09T18:06:00.000Z"
+    },
+    {
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-08T23:30:00.000Z"
+    },
+    {
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-08T18:00:00.000Z"
+    },
     {
       "title": "Is your language runtime part of the app or part of the platform?",
       "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
       "source": "CNCF",
       "category": "cloud",
       "date": "2026-12-08T12:30:00.000Z"
-    },
-    {
-      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-07T22:21:00.000Z"
-    },
-    {
-      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-07T20:00:00.000Z"
-    },
-    {
-      "title": "AWS Quick introduces usage datasets for organization-wide observability",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-07T19:00:00.000Z"
-    },
-    {
-      "title": "AWS HealthOmics now supports up to 60K run parameters",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-07T17:34:00.000Z"
     },
     {
       "title": "Choosing a vendor-neutral AI coding harness",
@@ -51,144 +65,130 @@
       "date": "2026-12-04T12:30:00.000Z"
     },
     {
-      "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-      "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-03T12:30:00.000Z"
-    },
-    {
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source": "Azure",
-      "category": "cloud",
-      "date": "2026-12-02T17:00:00.000Z"
-    },
-    {
-      "title": "Data centers orbitaux : Alatyr teste son robot assembleur BYLD",
-      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-orbitaux-alatyr-teste-son-robot-assembleur-byld",
+      "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-08T15:02:28.000Z"
+      "date": "2026-12-09T17:38:45.000Z"
     },
     {
-      "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+      "title": "Choisir la meilleure entreprise de portage salarial pour un freelance IT au TJM élevé",
+      "url": "https://www.lemondeinformatique.fr/publi_info/choisir-la-meilleure-entreprise-de-portage-salarial-pour-un-freelance-it-au-tjm-eleve",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-08T14:47:50.000Z"
+      "date": "2026-12-09T15:44:44.000Z"
     },
     {
-      "title": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
-      "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+      "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-08T14:13:21.000Z"
+      "date": "2026-12-09T14:33:38.000Z"
     },
     {
-      "title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
-      "url": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique",
+      "title": "Google prépare la disponibilité générale de Gemini agent pour 2027",
+      "url": "https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-08T13:55:00.000Z"
+      "date": "2026-12-09T13:59:00.000Z"
     },
     {
-      "title": "IA et sécurité : des risques qui transcendent les frontières",
-      "url": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
+      "title": "NemesIIS : la faille pré-authentification d'IIS et ASP.NET déjà exploitée en masse",
+      "url": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-08T13:46:00.000Z"
+      "date": "2026-12-09T13:39:00.000Z"
     },
     {
-      "title": "Cyberattaques : comment l'agentique affecte la réponse à incident",
-      "url": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
+      "title": "Microsoft : un patch tuesday de décembre colossal",
+      "url": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-08T13:13:00.000Z"
+      "date": "2026-12-09T13:35:00.000Z"
     },
     {
-      "title": "L'IA mal déployée menace les entreprises d'un « Gen Zexit »",
-      "url": "https://www.zdnet.fr/actualites/lia-mal-deployee-menace-les-entreprises-dun-gen-zexit-509478.htm#xtor=RSS-1",
+      "title": "Accenture et HEC Paris s’allient pour former les futurs managers de l’IA",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/accenture-et-hec-paris-s-allient-pour-former-les-futurs-managers-de-l-ia",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-09T13:16:07.000Z"
+    },
+    {
+      "title": "Le nouveau Nano Banana 3 de Google pourrait bien détrôner Photoshop",
+      "url": "https://www.zdnet.fr/actualites/le-nouveau-nano-banana-3-de-google-pourrait-bien-detroner-photoshop-509570.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-08T12:12:34.000Z"
+      "date": "2026-12-09T12:12:58.000Z"
     },
     {
-      "title": "Dossier : l’offensive d’AMD pour s’imposer dans les infrastructures d’IA",
-      "url": "https://www.lemagit.fr/essentialguide/Dossier-loffensive-dAMD-pour-simposer-dans-les-infrastructures-dIA",
-      "source": "LeMagIT",
+      "title": "Meta Muse débarque sur CarPlay",
+      "url": "https://www.zdnet.fr/actualites/meta-muse-debarque-sur-carplay-509577.htm#xtor=RSS-1",
+      "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-08T11:33:00.000Z"
+      "date": "2026-12-09T12:12:18.000Z"
     },
     {
-      "title": "Numeum : le numérique français repart, mais les marges restent sous pression",
-      "url": "https://www.lemondeinformatique.fr/it-direction/numeum-le-numerique-francais-repart-mais-les-marges-restent-sous-pression",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-08T11:30:00.000Z"
-    },
-    {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-08T19:03:53.000Z"
-    },
-    {
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-08T18:55:03.000Z"
-    },
-    {
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-08T18:41:02.000Z"
-    },
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-08T16:41:24.000Z"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-08T16:41:03.000Z"
+      "date": "2026-12-09T17:28:54.000Z"
     },
     {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-09T15:52:58.000Z"
+    },
+    {
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-09T15:01:11.000Z"
+    },
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-08T13:31:48.000Z"
+      "date": "2026-12-09T14:54:01.000Z"
     },
     {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-08T12:50:20.000Z"
+      "date": "2026-12-09T14:27:04.000Z"
     },
     {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-08T11:39:46.000Z"
+      "date": "2026-12-09T12:40:00.000Z"
     },
     {
-      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-09T11:56:28.000Z"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-09T11:00:00.000Z"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-08T00:00:00.000Z"
+      "date": "2026-12-09T00:00:00.000Z"
     }
   ]
 }
