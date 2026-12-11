@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-10T21:55:24.856Z",
+  "updated": "2026-12-11T22:49:33.808Z",
   "items": [
+    {
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-11T16:56:00.000Z"
+    },
+    {
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-11T15:58:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-11T14:00:00.000Z"
+    },
     {
       "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
       "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
@@ -9,11 +30,18 @@
       "date": "2026-12-11T14:00:00.000Z"
     },
     {
-      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-10T17:07:00.000Z"
+      "date": "2026-12-11T08:00:00.000Z"
     },
     {
       "title": "More than fake nodes: Who uses KWOK and how",
@@ -30,20 +58,6 @@
       "date": "2026-12-10T12:00:00.000Z"
     },
     {
-      "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
       "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
       "source": "CNCF",
@@ -51,144 +65,130 @@
       "date": "2026-12-10T00:30:00.000Z"
     },
     {
-      "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
-      "url": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-09T23:16:59.000Z"
-    },
-    {
-      "title": "You can now talk with AWS Quick (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-09T18:44:00.000Z"
-    },
-    {
-      "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+      "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-10T15:18:32.000Z"
+      "date": "2026-12-11T14:58:19.000Z"
     },
     {
-      "title": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
+      "title": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-10T14:41:46.000Z"
+      "date": "2026-12-11T14:13:18.000Z"
     },
     {
-      "title": "Comment passer au SOC autonome",
-      "url": "https://www.lemagit.fr/conseil/Comment-passer-au-SOC-autonome",
+      "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-11T13:52:02.000Z"
+    },
+    {
+      "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+      "url": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-10T14:02:00.000Z"
+      "date": "2026-12-11T12:35:00.000Z"
     },
     {
-      "title": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter",
+      "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
+      "url": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-11T12:12:25.000Z"
+    },
+    {
+      "title": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-10T13:28:19.000Z"
+      "date": "2026-12-11T11:12:38.000Z"
     },
     {
-      "title": "AMD accélère de 84 % la génération vidéo avec ComfyUI sur Radeon AI Pro R9700",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/amd-accelere-de-84-la-generation-video-avec-comfyui-sur-radeon-ai-pro-r9700",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-10T13:10:41.000Z"
-    },
-    {
-      "title": "Test Garmin Edge Explore 3 Plus : le compteur de vélo à commandes vocales dédié aux cyclistes amateurs",
-      "url": "https://www.zdnet.fr/guide-achat/test-garmin-edge-explore-3-plus-le-compteur-de-velo-a-commandes-vocales-dedie-aux-cyclistes-amateurs-509801.htm#xtor=RSS-1",
+      "title": "Fibre optique : 95,7 % du territoire couvert et 28,6 millions d'abonnés",
+      "url": "https://www.zdnet.fr/actualites/fibre-optique-957-du-territoire-couvert-et-286-millions-dabonnes-509982.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-10T11:12:59.000Z"
+      "date": "2026-12-11T11:12:38.000Z"
     },
     {
-      "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-      "url": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
-      "source": "ZDNet France",
+      "title": "Acronis joue la carte des régions",
+      "url": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
+      "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-10T11:12:13.000Z"
+      "date": "2026-12-11T10:34:00.000Z"
     },
     {
-      "title": "Empreinte énergétique de l'IA : une étude d'OpenAI révèle le poids des requêtes complexes sur l'inférence",
-      "url": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm#xtor=RSS-1",
-      "source": "ZDNet France",
+      "title": "Cyberhebdo du 11 décembre 2026 : encore une semaine redoutablement intense",
+      "url": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
+      "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-10T10:12:40.000Z"
+      "date": "2026-12-11T10:28:00.000Z"
     },
     {
-      "title": "Australie : TikTok et Instagram progressent chez les moins de 16 ans malgré l'interdiction",
-      "url": "https://www.zdnet.fr/actualites/australie-tiktok-et-instagram-progressent-chez-les-moins-de-16-ans-malgre-linterdiction-509782.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-10T10:12:21.000Z"
-    },
-    {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-10T21:38:10.000Z"
+      "date": "2026-12-11T20:16:48.000Z"
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-10T20:18:19.000Z"
+      "date": "2026-12-11T19:28:28.000Z"
     },
     {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-10T19:39:59.000Z"
+      "date": "2026-12-11T18:20:25.000Z"
     },
     {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-10T18:44:25.000Z"
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-10T18:18:28.000Z"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-10T18:07:02.000Z"
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-10T17:43:18.000Z"
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-10T17:28:06.000Z"
+      "date": "2026-12-11T17:48:35.000Z"
     },
     {
-      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-11T16:41:37.000Z"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-11T13:37:18.000Z"
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-11T12:40:00.000Z"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-11T12:00:03.000Z"
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-10T00:00:00.000Z"
+      "date": "2026-12-11T00:00:00.000Z"
     }
   ]
 }
