@@ -1,33 +1,47 @@
 {
-  "updated": "2026-12-13T20:52:12.360Z",
+  "updated": "2026-12-15T00:23:29.682Z",
   "items": [
     {
-      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-      "source": "AWS",
+      "title": "What carries over from NGINX to Gateway API, and what comes next",
+      "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+      "source": "CNCF",
       "category": "cloud",
-      "date": "2026-12-11T18:54:00.000Z"
+      "date": "2026-12-14T21:54:37.000Z"
     },
     {
-      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-11T16:56:00.000Z"
+      "date": "2026-12-14T19:00:00.000Z"
     },
     {
-      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-11T15:58:00.000Z"
+      "date": "2026-12-14T18:23:00.000Z"
     },
     {
-      "title": "Amazon S3 Vectors now supports server access logging",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-11T14:00:00.000Z"
+      "date": "2026-12-14T18:00:00.000Z"
+    },
+    {
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+      "url": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-14T12:30:00.000Z"
     },
     {
       "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
@@ -51,144 +65,130 @@
       "date": "2026-12-10T14:00:00.000Z"
     },
     {
-      "title": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
-      "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
-      "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-10T00:30:00.000Z"
-    },
-    {
-      "title": "Bose Noise Cancelling Wired Earbuds : la réduction de bruit sans batterie ni Bluetooth",
-      "url": "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-12T11:12:46.000Z"
-    },
-    {
-      "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+      "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-11T14:58:19.000Z"
+      "date": "2026-12-14T15:24:27.000Z"
     },
     {
-      "title": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+      "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-11T14:13:18.000Z"
+      "date": "2026-12-14T14:44:55.000Z"
     },
     {
-      "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+      "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-11T13:52:02.000Z"
+      "date": "2026-12-14T14:04:29.000Z"
     },
     {
-      "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-      "url": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+      "title": "Visa investit 500 M€ en Europe",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/visa-investit-500-m-en-europe",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-14T12:56:45.000Z"
+    },
+    {
+      "title": "Gemini se connecte à Salesforce, Slack et Tableau",
+      "url": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-11T12:35:00.000Z"
+      "date": "2026-12-14T12:50:00.000Z"
     },
     {
-      "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
-      "url": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-11T12:12:25.000Z"
-    },
-    {
-      "title": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-11T11:12:38.000Z"
-    },
-    {
-      "title": "Fibre optique : 95,7 % du territoire couvert et 28,6 millions d'abonnés",
-      "url": "https://www.zdnet.fr/actualites/fibre-optique-957-du-territoire-couvert-et-286-millions-dabonnes-509982.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-11T11:12:38.000Z"
-    },
-    {
-      "title": "Acronis joue la carte des régions",
-      "url": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
+      "title": "La flotte d’agents IA de CMA CGM",
+      "url": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-11T10:34:00.000Z"
+      "date": "2026-12-14T11:46:00.000Z"
     },
     {
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "title": "L’iPhone 21 Pro pourrait reprendre l’une des meilleures idées du Galaxy S26 Ultra",
+      "url": "https://www.zdnet.fr/actualites/liphone-21-pro-pourrait-emprunter-au-galaxy-s26-ultra-sa-fonction-phare-510052.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-14T11:12:58.000Z"
+    },
+    {
+      "title": "ZD Tech : SpaceX détruit 1 000 satellites Starlink, le revers écologique de l'opération",
+      "url": "https://www.zdnet.fr/actualites/zd-tech-spacex-detruit-1-000-satellites-starlink-le-revers-ecologique-de-loperation-509915.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-14T11:12:42.000Z"
+    },
+    {
+      "title": "ZDNET Morning 14/12/2026 : Le fléau des « look-up », Ecran anti-espion sur l'iPhone 21 Pro, Bose lance des écouteurs filaires ANC,...",
+      "url": "https://www.zdnet.fr/actualites/zdnet-morning-14-12-2026-le-fleau-des-look-up-ecran-anti-espion-sur-liphone-21-pro-bose-lance-des-ecouteurs-filaires-anc-510076.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-14T11:12:30.000Z"
+    },
+    {
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-13T15:26:13.000Z"
+      "date": "2026-12-14T21:56:54.000Z"
     },
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-13T06:14:43.000Z"
-    },
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-12T17:50:56.000Z"
+      "date": "2026-12-14T20:59:49.000Z"
     },
     {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-12T15:16:54.000Z"
+      "date": "2026-12-14T19:32:22.000Z"
     },
     {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-14T17:01:55.000Z"
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-14T16:52:05.000Z"
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-12T14:10:19.000Z"
+      "date": "2026-12-14T16:36:17.000Z"
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-12T11:48:35.000Z"
+      "date": "2026-12-14T15:37:39.000Z"
     },
     {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-12T10:53:27.000Z"
+      "date": "2026-12-14T13:16:33.000Z"
     },
     {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-12T10:10:06.000Z"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-11T00:00:00.000Z"
+      "date": "2026-12-14T00:00:00.000Z"
     }
   ]
 }
