@@ -1,19 +1,54 @@
 {
-  "updated": "2026-12-17T12:18:08.212Z",
+  "updated": "2026-12-18T11:56:15.178Z",
   "items": [
     {
-      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-16T23:00:00.000Z"
+      "date": "2026-12-17T22:56:00.000Z"
     },
     {
-      "title": "Amazon Aurora DSQL now supports savepoints",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-16T21:55:00.000Z"
+      "date": "2026-12-17T22:00:00.000Z"
+    },
+    {
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-17T21:10:00.000Z"
+    },
+    {
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-17T18:30:00.000Z"
+    },
+    {
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-17T18:00:00.000Z"
+    },
+    {
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "source": "Azure",
+      "category": "cloud",
+      "date": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-17T12:30:00.000Z"
     },
     {
       "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
@@ -23,20 +58,6 @@
       "date": "2026-12-16T21:00:00.000Z"
     },
     {
-      "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-16T19:58:00.000Z"
-    },
-    {
-      "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-16T19:00:00.000Z"
-    },
-    {
       "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
       "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
       "source": "CNCF",
@@ -44,151 +65,130 @@
       "date": "2026-12-16T12:30:00.000Z"
     },
     {
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "source": "Kubernetes",
-      "category": "cloud",
-      "date": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
-      "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-15T16:27:28.000Z"
-    },
-    {
-      "title": "The platform must account for what its agents do",
-      "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-15T12:30:00.000Z"
-    },
-    {
-      "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-17T12:08:37.000Z"
-    },
-    {
-      "title": "Agents IA : Claude dépasse ChatGPT, dans un web désormais dominé à 60 % par les bots",
-      "url": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1",
+      "title": "Télécoms : le marché entreprise recule depuis 15 ans, les investissements chutent de 15 % en 2025",
+      "url": "https://www.zdnet.fr/actualites/telecoms-le-marche-entreprise-recule-depuis-15-ans-les-investissements-chutent-de-15-en-2025-510515.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-17T11:12:15.000Z"
+      "date": "2026-12-18T12:12:32.000Z"
     },
     {
-      "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-17T10:55:11.000Z"
-    },
-    {
-      "title": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-17T10:49:26.000Z"
-    },
-    {
-      "title": "Norton 360 for Gamers à 34,99 € la première année : une protection pensée pour les joueurs",
-      "url": "https://www.zdnet.fr/publicite/norton-360-for-gamers-a-3499-e-la-premiere-annee-une-protection-pensee-pour-les-joueurs-510006.htm#xtor=RSS-1",
+      "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
+      "url": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-17T10:12:54.000Z"
+      "date": "2026-12-18T11:12:31.000Z"
     },
     {
-      "title": "OpenAI, Google, Meta… La course à l’intelligence artificielle menacée d’un coup d’arrêt aux États-Unis",
-      "url": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-17T10:12:23.000Z"
-    },
-    {
-      "title": "ZDNET Morning 17/12/2026 : Paiement par carte bancaire RATP, Avocats et IA, Une solution pour limiter la casse côté courriels,...",
-      "url": "https://www.zdnet.fr/actualites/zdnet-morning-17-12-2026-paiement-par-carte-bancaire-ratp-avocats-et-ia-une-solution-pour-limiter-la-casse-cote-courriels-510386.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-17T10:12:08.000Z"
-    },
-    {
-      "title": "SpaceX préparerait sa propre puce IA avec Broadcom",
-      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
+      "title": "LinkedIn enrichit ses abonnements Premium pour les entreprises",
+      "url": "https://www.lemondeinformatique.fr/applications-developpement/linkedin-enrichit-ses-abonnements-premium-pour-les-entreprises",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-17T10:08:02.000Z"
+      "date": "2026-12-18T10:46:06.000Z"
     },
     {
-      "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-      "url": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+      "title": "Micron a déjà vendu toute sa mémoire HBM de 2027 et prévient que les prix vont grimper",
+      "url": "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-18T10:12:34.000Z"
+    },
+    {
+      "title": "ZDNET Morning 18/12/2026 : Déploiement RRF, Pénurie de mémoire et de SSD jusqu'en 2028, Anthropic enrichit ses applications avec la dictée contextuelle,...",
+      "url": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-18T10:12:17.000Z"
+    },
+    {
+      "title": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-18T10:07:59.000Z"
+    },
+    {
+      "title": "Anthropic étend les capacités vocales de Claude",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-18T09:13:52.000Z"
+    },
+    {
+      "title": "Amazon adapte sa logistique pour livrer des produits frais le jour même en Île-de-France",
+      "url": "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-18T09:04:07.000Z"
+    },
+    {
+      "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+      "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-16T19:20:00.000Z"
+      "date": "2026-12-18T04:25:00.000Z"
     },
     {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-17T11:19:46.000Z"
+      "date": "2026-12-18T11:24:48.000Z"
     },
     {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-18T11:13:35.000Z"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-17T10:00:00.000Z"
+      "date": "2026-12-18T10:20:40.000Z"
     },
     {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-17T08:47:35.000Z"
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-17T08:36:28.000Z"
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-17T08:30:11.000Z"
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-17T08:01:26.000Z"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-17T01:34:34.000Z"
+      "date": "2026-12-18T09:16:32.000Z"
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-18T08:56:08.000Z"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-16T22:32:21.000Z"
+      "date": "2026-12-18T08:13:51.000Z"
     },
     {
-      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-18T06:04:58.000Z"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-18T06:00:54.000Z"
+    },
+    {
+      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-16T00:00:00.000Z"
+      "date": "2026-12-17T00:00:00.000Z"
     }
   ]
 }
