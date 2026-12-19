@@ -1,26 +1,54 @@
 {
-  "updated": "2026-12-18T11:56:15.178Z",
+  "updated": "2026-12-19T11:27:16.032Z",
   "items": [
     {
-      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-17T22:56:00.000Z"
+      "date": "2026-12-18T22:43:00.000Z"
     },
     {
-      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-17T22:00:00.000Z"
+      "date": "2026-12-18T19:32:00.000Z"
     },
     {
-      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
       "source": "AWS",
       "category": "cloud",
-      "date": "2026-12-17T21:10:00.000Z"
+      "date": "2026-12-18T19:23:00.000Z"
+    },
+    {
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-18T18:30:00.000Z"
+    },
+    {
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-18T18:00:00.000Z"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source": "Azure",
+      "category": "cloud",
+      "date": "2026-12-18T17:00:25.000Z"
+    },
+    {
+      "title": "Istio PQC Update",
+      "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-18T12:30:00.000Z"
     },
     {
       "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
@@ -30,13 +58,6 @@
       "date": "2026-12-17T18:30:00.000Z"
     },
     {
-      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-17T18:00:00.000Z"
-    },
-    {
       "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
       "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
       "source": "Azure",
@@ -44,151 +65,130 @@
       "date": "2026-12-17T17:00:00.000Z"
     },
     {
-      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
-      "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-17T12:30:00.000Z"
-    },
-    {
-      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-      "source": "Azure",
-      "category": "cloud",
-      "date": "2026-12-16T21:00:00.000Z"
-    },
-    {
-      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
-      "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-16T12:30:00.000Z"
-    },
-    {
-      "title": "Télécoms : le marché entreprise recule depuis 15 ans, les investissements chutent de 15 % en 2025",
-      "url": "https://www.zdnet.fr/actualites/telecoms-le-marche-entreprise-recule-depuis-15-ans-les-investissements-chutent-de-15-en-2025-510515.htm#xtor=RSS-1",
+      "title": "Long trajet pour les vacances ? Les 10 réglages Google Maps à modifier dès maintenant",
+      "url": "https://www.zdnet.fr/pratique/long-trajet-pour-les-vacances-les-10-reglages-google-maps-a-modifier-des-maintenant-509644.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-18T12:12:32.000Z"
+      "date": "2026-12-19T11:12:44.000Z"
     },
     {
-      "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
-      "url": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
+      "title": "LG ajoute du cyan à son téléviseur Micro RGB LED : vraie avancée ou argument marketing ?",
+      "url": "https://www.zdnet.fr/actualites/le-nouveau-televiseur-rgbc-de-116-pouces-de-lg-ajoute-une-quatrieme-teinte-mais-je-reste-sceptique-510392.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-18T11:12:31.000Z"
+      "date": "2026-12-19T10:12:14.000Z"
     },
     {
-      "title": "LinkedIn enrichit ses abonnements Premium pour les entreprises",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/linkedin-enrichit-ses-abonnements-premium-pour-les-entreprises",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-18T10:46:06.000Z"
-    },
-    {
-      "title": "Micron a déjà vendu toute sa mémoire HBM de 2027 et prévient que les prix vont grimper",
-      "url": "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1",
+      "title": "Hébergement Web : IONOS propose 12 mois à 1 € HT avec son pack Plus",
+      "url": "https://www.zdnet.fr/publicite/hebergement-web-ionos-propose-12-mois-a-1-e-ht-avec-son-pack-plus-510342.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-18T10:12:34.000Z"
+      "date": "2026-12-19T10:12:13.000Z"
     },
     {
-      "title": "ZDNET Morning 18/12/2026 : Déploiement RRF, Pénurie de mémoire et de SSD jusqu'en 2028, Anthropic enrichit ses applications avec la dictée contextuelle,...",
-      "url": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-18T10:12:17.000Z"
-    },
-    {
-      "title": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
-      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
+      "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-18T10:07:59.000Z"
+      "date": "2026-12-18T17:38:02.000Z"
     },
     {
-      "title": "Anthropic étend les capacités vocales de Claude",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+      "title": "Qualcomm confirme des suppressions de postes dans le monde et chez Alphawave",
+      "url": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-18T09:13:52.000Z"
+      "date": "2026-12-18T16:51:24.000Z"
     },
     {
-      "title": "Amazon adapte sa logistique pour livrer des produits frais le jour même en Île-de-France",
-      "url": "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france",
+      "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-18T09:04:07.000Z"
+      "date": "2026-12-18T15:54:19.000Z"
     },
     {
-      "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-      "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+      "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+      "url": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-18T04:25:00.000Z"
+      "date": "2026-12-18T14:55:00.000Z"
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-18T11:24:48.000Z"
+      "title": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-18T14:37:28.000Z"
     },
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+      "url": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
+      "source": "LeMagIT",
+      "category": "tech",
+      "date": "2026-12-18T12:24:00.000Z"
+    },
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-18T11:13:35.000Z"
+      "date": "2026-12-19T07:23:54.000Z"
     },
     {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-18T10:20:40.000Z"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-18T09:16:32.000Z"
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-18T08:56:08.000Z"
+      "date": "2026-12-19T06:57:04.000Z"
     },
     {
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-19T06:49:06.000Z"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-18T08:13:51.000Z"
+      "date": "2026-12-18T22:41:27.000Z"
     },
     {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-18T21:11:31.000Z"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-18T20:12:09.000Z"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-18T19:54:51.000Z"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-18T06:04:58.000Z"
+      "date": "2026-12-18T17:45:31.000Z"
     },
     {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-18T06:00:54.000Z"
-    },
-    {
-      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-17T00:00:00.000Z"
+      "date": "2026-12-18T00:00:00.000Z"
     }
   ]
 }
