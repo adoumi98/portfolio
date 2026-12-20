@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:27:16.032Z",
+  "updated": "2026-12-20T11:35:14.407Z",
   "items": [
     {
       "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
@@ -65,25 +65,32 @@
       "date": "2026-12-17T17:00:00.000Z"
     },
     {
+      "title": "Niri sur LumaOS : la mosaïque de fenêtres enfin accessible aux débutants sous Linux",
+      "url": "https://www.zdnet.fr/pratique/niri-sur-lumaos-la-mosaique-de-fenetres-enfin-accessible-aux-debutants-sous-linux-510525.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-20T10:12:13.000Z"
+    },
+    {
+      "title": "Cadeaux de Noël : Avast aide à repérer les faux sites avec une offre à prix réduit",
+      "url": "https://www.zdnet.fr/publicite/cadeaux-de-noel-avast-aide-a-reperer-les-faux-sites-avec-une-offre-a-prix-reduit-510335.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-20T10:12:11.000Z"
+    },
+    {
+      "title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+      "url": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-19T11:12:50.000Z"
+    },
+    {
       "title": "Long trajet pour les vacances ? Les 10 réglages Google Maps à modifier dès maintenant",
       "url": "https://www.zdnet.fr/pratique/long-trajet-pour-les-vacances-les-10-reglages-google-maps-a-modifier-des-maintenant-509644.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
       "date": "2026-12-19T11:12:44.000Z"
-    },
-    {
-      "title": "LG ajoute du cyan à son téléviseur Micro RGB LED : vraie avancée ou argument marketing ?",
-      "url": "https://www.zdnet.fr/actualites/le-nouveau-televiseur-rgbc-de-116-pouces-de-lg-ajoute-une-quatrieme-teinte-mais-je-reste-sceptique-510392.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-19T10:12:14.000Z"
-    },
-    {
-      "title": "Hébergement Web : IONOS propose 12 mois à 1 € HT avec son pack Plus",
-      "url": "https://www.zdnet.fr/publicite/hebergement-web-ionos-propose-12-mois-a-1-e-ht-avec-son-pack-plus-510342.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-19T10:12:13.000Z"
     },
     {
       "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
@@ -121,11 +128,18 @@
       "date": "2026-12-18T14:37:28.000Z"
     },
     {
-      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
-      "url": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
-      "source": "LeMagIT",
-      "category": "tech",
-      "date": "2026-12-18T12:24:00.000Z"
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-19T15:26:32.000Z"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-19T15:17:34.000Z"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -161,20 +175,6 @@
       "source": "BleepingComputer",
       "category": "security",
       "date": "2026-12-18T21:11:31.000Z"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-18T20:12:09.000Z"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-18T19:54:51.000Z"
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
