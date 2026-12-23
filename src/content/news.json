@@ -1,26 +1,54 @@
 {
-  "updated": "2026-12-22T13:25:54.385Z",
+  "updated": "2026-12-23T13:02:24.873Z",
   "items": [
+    {
+      "title": "Remediating CVEs across the stack",
+      "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "title": "AWS Account Management now supports self-service account reopening",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-23T00:49:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-22T20:00:00.000Z"
+    },
+    {
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-22T18:30:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-22T18:24:00.000Z"
+    },
     {
       "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
       "url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
       "source": "CNCF",
       "category": "cloud",
       "date": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "title": "Amazon VPC now supports custom rule limits for individual security groups",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-21T23:31:00.000Z"
-    },
-    {
-      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-21T23:12:00.000Z"
     },
     {
       "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
@@ -30,20 +58,6 @@
       "date": "2026-12-21T22:26:26.000Z"
     },
     {
-      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-21T20:25:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-21T20:13:00.000Z"
-    },
-    {
       "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
       "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
       "source": "Kubernetes",
@@ -51,144 +65,130 @@
       "date": "2026-12-21T18:30:00.000Z"
     },
     {
-      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
-      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-21T17:59:47.000Z"
-    },
-    {
-      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
-      "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "title": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
-      "url": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-22T12:31:20.000Z"
-    },
-    {
-      "title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-22T12:30:00.000Z"
-    },
-    {
-      "title": "Smartphones, SFR, TVA sur Canal+, ce qui va alourdir votre facture en 2027",
-      "url": "https://www.zdnet.fr/actualites/smartphones-sfr-tva-sur-canal-ce-qui-va-alourdir-votre-facture-en-2027-510739.htm#xtor=RSS-1",
+      "title": "Faute de SecNumCloud, AWS contourne le verrou français avec Outscale",
+      "url": "https://www.zdnet.fr/actualites/faute-de-secnumcloud-aws-contourne-le-verrou-francais-avec-outscale-510833.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-22T12:12:48.000Z"
+      "date": "2026-12-23T12:12:52.000Z"
     },
     {
-      "title": "« 18 mois pour un premier agent » : l’aveu de Société Générale sur la réalité de l’industrialisation de l'IA",
-      "url": "https://www.zdnet.fr/actualites/18-mois-pour-un-premier-agent-laveu-de-societe-generale-sur-la-realite-de-lindustrialisation-de-lia-510726.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-22T12:12:13.000Z"
-    },
-    {
-      "title": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
-      "url": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-22T12:12:07.000Z"
-    },
-    {
-      "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+      "title": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-22T11:44:32.000Z"
+      "date": "2026-12-23T12:02:42.000Z"
     },
     {
-      "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+      "title": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
+      "url": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-22T11:08:27.000Z"
+      "date": "2026-12-23T10:12:49.000Z"
     },
     {
-      "title": "ZDNET Morning 22/12/2026 : Anthropic déploie Claude Opus 5.6 et Sonnet 5.6, Cryptographie : l'ANSSI relève ses exigences, Noyau Linux 7.4 et Rust,...",
-      "url": "https://www.zdnet.fr/actualites/zdnet-morning-22-12-2026-anthropic-deploie-claude-opus-5-6-et-sonnet-5-6-cryptographie-lanssi-releve-ses-exigences-noyau-linux-7-4-et-rust-510722.htm#xtor=RSS-1",
+      "title": "ZDNET Morning 23/12/2026 : SAP prêt à racheter la licorne française Pigment, ElevenLabs s'attaque au marché des assistants vocaux, Véhicules électriques : BYD et Tesla mettent la pression,...",
+      "url": "https://www.zdnet.fr/actualites/zdnet-morning-23-12-2026-sap-pret-racheter-la-licorne-francaise-pigment-elevenlabs-sattaque-au-marche-des-assistants-vocaux-vehicules-electriques-byd-et-tesla-mettent-la-pression-510832.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-22T10:12:52.000Z"
+      "date": "2026-12-23T10:12:41.000Z"
     },
     {
-      "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
-      "url": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+      "title": "ElevenLabs lance ElevenAI : un nouvel assistant vocal pour les réunions face à Teams, Meet et Zoom",
+      "url": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-23T10:12:21.000Z"
+    },
+    {
+      "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-23T09:34:43.000Z"
+    },
+    {
+      "title": "Voiture électrique, BYD et Tesla accélèrent face à Renault, Stellantis et Kia",
+      "url": "https://www.zdnet.fr/actualites/voiture-electrique-byd-et-tesla-accelerent-face-a-renault-stellantis-et-kia-510813.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-23T09:12:07.000Z"
+    },
+    {
+      "title": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+      "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-23T09:08:47.000Z"
+    },
+    {
+      "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+      "url": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-18T14:55:00.000Z"
+      "date": "2026-12-23T03:57:00.000Z"
     },
     {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-22T12:17:34.000Z"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-22T12:01:04.000Z"
+      "date": "2026-12-23T12:56:04.000Z"
     },
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-22T12:00:00.000Z"
+      "date": "2026-12-23T12:16:48.000Z"
     },
     {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-22T11:11:31.000Z"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-22T10:05:05.000Z"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-22T09:01:11.000Z"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-22T08:51:20.000Z"
+      "date": "2026-12-23T12:09:21.000Z"
     },
     {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-22T07:33:08.000Z"
+      "date": "2026-12-23T11:43:04.000Z"
     },
     {
-      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-23T10:40:05.000Z"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-23T09:34:17.000Z"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-23T08:30:49.000Z"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-22T22:32:06.000Z"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-21T00:00:00.000Z"
+      "date": "2026-12-22T00:00:00.000Z"
     }
   ]
 }
