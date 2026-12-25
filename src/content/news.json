@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-24T13:11:07.576Z",
+  "updated": "2026-12-25T12:59:38.632Z",
   "items": [
+    {
+      "title": "When can you retire a signing algorithm?",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-25T12:30:00.000Z"
+    },
+    {
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "title": "How to build your own DBaaS",
+      "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-24T20:24:41.000Z"
+    },
+    {
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-24T18:09:00.000Z"
+    },
+    {
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-24T08:30:00.000Z"
+    },
     {
       "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
@@ -23,20 +58,6 @@
       "date": "2026-12-23T18:30:00.000Z"
     },
     {
-      "title": "New AWS experience now places builders in four additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-23T18:11:00.000Z"
-    },
-    {
-      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-23T17:00:00.000Z"
-    },
-    {
       "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
       "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
       "source": "CNCF",
@@ -44,88 +65,109 @@
       "date": "2026-12-23T15:11:51.000Z"
     },
     {
-      "title": "Remediating CVEs across the stack",
-      "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-      "source": "Kubernetes",
-      "category": "cloud",
-      "date": "2026-12-22T18:30:00.000Z"
-    },
-    {
-      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
-      "url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-24T12:30:00.000Z"
-    },
-    {
-      "title": "Agents IA sur Windows, vérifiez si vos extensions skills.sh sont compromises",
-      "url": "https://www.zdnet.fr/actualites/agents-ia-sur-windows-verifiez-si-vos-extensions-skills-sh-sont-compromises-510929.htm#xtor=RSS-1",
+      "title": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
+      "url": "https://www.zdnet.fr/actualites/home-cinema-la-gamme-2027-de-samsung-ressemble-beaucoup-a-ce-que-fait-sonos-510966.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-24T12:12:08.000Z"
+      "date": "2026-12-25T11:12:58.000Z"
     },
     {
-      "title": "Sous le flot des affaires, comment Nvidia prépare l'après-Jensen Huang",
-      "url": "https://www.zdnet.fr/actualites/sous-le-flot-des-affaires-comment-nvidia-prepare-lapres-jensen-huang-510927.htm#xtor=RSS-1",
+      "title": "Pas de licence Microsoft Word sur le nouvel ordinateur de Noël ? Découvrez WordCraft, son clone gratuit et open source",
+      "url": "https://www.zdnet.fr/pratique/pas-de-licence-microsoft-word-sur-le-nouvel-ordinateur-de-noel-decouvrez-wordcraft-son-clone-gratuit-et-open-source-509648.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-24T11:12:32.000Z"
+      "date": "2026-12-25T11:12:42.000Z"
     },
     {
-      "title": "Ces piratages de 2026 dont on se souviendra",
-      "url": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
+      "title": "IONOS : hébergez votre site WordPress dès 1,20 €/mois avec les mises à jour automatiques",
+      "url": "https://www.zdnet.fr/publicite/ionos-hebergez-votre-site-wordpress-des-120-e-mois-avec-les-mises-a-jour-automatiques-510899.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-24T11:12:01.000Z"
+      "date": "2026-12-25T10:12:41.000Z"
     },
     {
-      "title": "Huit façons d’apprendre avec l’IA au travail",
-      "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-24T10:45:00.000Z"
-    },
-    {
-      "title": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
-      "url": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
+      "title": "ZD Tech : Vos guirlandes de Noël connectées Govee peuvent-elles exposer votre entreprise ?",
+      "url": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-24T10:12:37.000Z"
+      "date": "2026-12-25T08:12:01.000Z"
     },
     {
-      "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+      "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-24T10:00:00.000Z"
+      "date": "2026-12-24T18:19:58.000Z"
     },
     {
-      "title": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
-      "url": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+      "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
+      "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-24T09:05:17.000Z"
+      "date": "2026-12-24T16:00:00.000Z"
     },
     {
-      "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
-      "url": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+      "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-24T15:21:41.000Z"
+    },
+    {
+      "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-24T14:17:25.000Z"
+    },
+    {
+      "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+      "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-24T06:33:00.000Z"
+      "date": "2026-12-24T11:20:00.000Z"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-25T10:01:01.000Z"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-25T09:15:38.000Z"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-25T06:53:34.000Z"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-25T06:09:38.000Z"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-24T20:35:45.000Z"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-24T14:00:43.000Z"
     },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -142,53 +184,11 @@
       "date": "2026-12-24T10:50:25.000Z"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-24T09:49:51.000Z"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-24T09:24:19.000Z"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-24T09:24:16.000Z"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-24T06:32:03.000Z"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-24T05:48:28.000Z"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-23T20:56:29.000Z"
-    },
-    {
-      "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-23T00:00:00.000Z"
+      "date": "2026-12-24T00:00:00.000Z"
     }
   ]
 }
