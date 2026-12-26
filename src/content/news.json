@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:59:38.632Z",
+  "updated": "2026-12-26T12:22:26.968Z",
   "items": [
     {
       "title": "When can you retire a signing algorithm?",
@@ -65,6 +65,20 @@
       "date": "2026-12-23T15:11:51.000Z"
     },
     {
+      "title": "J’ai comparé le MacBook Neo neuf et un MacBook Pro M2 reconditionné : mon verdict sans appel",
+      "url": "https://www.zdnet.fr/guide-achat/jai-compare-le-macbook-neo-neuf-et-un-macbook-pro-m2-reconditionne-mon-verdict-sans-appel-510902.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-26T10:12:49.000Z"
+    },
+    {
+      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-25T15:27:38.000Z"
+    },
+    {
       "title": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
       "url": "https://www.zdnet.fr/actualites/home-cinema-la-gamme-2027-de-samsung-ressemble-beaucoup-a-ce-que-fait-sonos-510966.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -84,13 +98,6 @@
       "source": "ZDNet France",
       "category": "tech",
       "date": "2026-12-25T10:12:41.000Z"
-    },
-    {
-      "title": "ZD Tech : Vos guirlandes de Noël connectées Govee peuvent-elles exposer votre entreprise ?",
-      "url": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-25T08:12:01.000Z"
     },
     {
       "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
@@ -114,13 +121,6 @@
       "date": "2026-12-24T15:21:41.000Z"
     },
     {
-      "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
-      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-24T14:17:25.000Z"
-    },
-    {
       "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
       "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
       "source": "LeMagIT",
@@ -128,32 +128,39 @@
       "date": "2026-12-24T11:20:00.000Z"
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-25T10:01:01.000Z"
+      "date": "2026-12-26T08:47:44.000Z"
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-25T09:15:38.000Z"
+      "date": "2026-12-26T06:46:11.000Z"
     },
     {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-25T06:53:34.000Z"
+      "date": "2026-12-25T22:10:54.000Z"
     },
     {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-25T06:09:38.000Z"
+      "date": "2026-12-25T18:28:52.000Z"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-25T15:21:32.000Z"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -175,13 +182,6 @@
       "source": "BleepingComputer",
       "category": "security",
       "date": "2026-12-24T13:02:50.000Z"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-24T10:50:25.000Z"
     },
     {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
