@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:22:26.968Z",
+  "updated": "2026-12-27T12:37:08.425Z",
   "items": [
     {
       "title": "When can you retire a signing algorithm?",
@@ -65,6 +65,20 @@
       "date": "2026-12-23T15:11:51.000Z"
     },
     {
+      "title": "Ces adaptateurs magnétiques USB-C ont sauvé mon PC plus d’une fois",
+      "url": "https://www.zdnet.fr/guide-achat/ces-adaptateurs-magnetiques-usb-c-ont-sauve-mon-pc-plus-dune-fois-510930.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-27T10:12:45.000Z"
+    },
+    {
+      "title": "Bonnes résolutions 2027 : automatisez votre routine avec les « actions programmées » de Gemini (et les 15 idées à tester pendant les vacances)",
+      "url": "https://www.zdnet.fr/pratique/bonnes-resolutions-2027-automatisez-votre-routine-avec-les-actions-programmees-de-gemini-et-les-15-idees-a-tester-pendant-les-vacances-509655.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-27T02:12:23.000Z"
+    },
+    {
       "title": "J’ai comparé le MacBook Neo neuf et un MacBook Pro M2 reconditionné : mon verdict sans appel",
       "url": "https://www.zdnet.fr/guide-achat/jai-compare-le-macbook-neo-neuf-et-un-macbook-pro-m2-reconditionne-mon-verdict-sans-appel-510902.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -72,32 +86,18 @@
       "date": "2026-12-26T10:12:49.000Z"
     },
     {
+      "title": "PC Windows qui rame chez vos parents (ou tout juste déballé sous le sapin) ? Winhance nettoie, optimise et personnalise tout en quelques clics",
+      "url": "https://www.zdnet.fr/pratique/pc-windows-qui-rame-chez-vos-parents-ou-tout-juste-deballe-sous-le-sapin-winhance-nettoie-optimise-et-personnalise-tout-en-quelques-clics-509656.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-26T04:12:22.000Z"
+    },
+    {
       "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
       "source": "Le Monde Informatique",
       "category": "tech",
       "date": "2026-12-25T15:27:38.000Z"
-    },
-    {
-      "title": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
-      "url": "https://www.zdnet.fr/actualites/home-cinema-la-gamme-2027-de-samsung-ressemble-beaucoup-a-ce-que-fait-sonos-510966.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-25T11:12:58.000Z"
-    },
-    {
-      "title": "Pas de licence Microsoft Word sur le nouvel ordinateur de Noël ? Découvrez WordCraft, son clone gratuit et open source",
-      "url": "https://www.zdnet.fr/pratique/pas-de-licence-microsoft-word-sur-le-nouvel-ordinateur-de-noel-decouvrez-wordcraft-son-clone-gratuit-et-open-source-509648.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-25T11:12:42.000Z"
-    },
-    {
-      "title": "IONOS : hébergez votre site WordPress dès 1,20 €/mois avec les mises à jour automatiques",
-      "url": "https://www.zdnet.fr/publicite/ionos-hebergez-votre-site-wordpress-des-120-e-mois-avec-les-mises-a-jour-automatiques-510899.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-25T10:12:41.000Z"
     },
     {
       "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
@@ -126,6 +126,27 @@
       "source": "LeMagIT",
       "category": "tech",
       "date": "2026-12-24T11:20:00.000Z"
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-26T16:49:38.000Z"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-26T15:32:34.000Z"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-26T14:31:40.000Z"
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -161,27 +182,6 @@
       "source": "BleepingComputer",
       "category": "security",
       "date": "2026-12-25T15:21:32.000Z"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-24T20:35:45.000Z"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-24T14:00:43.000Z"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-24T13:02:50.000Z"
     },
     {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
