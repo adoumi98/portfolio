@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-27T12:37:08.425Z",
+  "updated": "2026-12-28T15:29:52.275Z",
   "items": [
+    {
+      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+      "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-28T12:00:00.000Z"
+    },
     {
       "title": "When can you retire a signing algorithm?",
       "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
@@ -58,130 +65,123 @@
       "date": "2026-12-23T18:30:00.000Z"
     },
     {
-      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
-      "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-23T15:11:51.000Z"
-    },
-    {
-      "title": "Ces adaptateurs magnétiques USB-C ont sauvé mon PC plus d’une fois",
-      "url": "https://www.zdnet.fr/guide-achat/ces-adaptateurs-magnetiques-usb-c-ont-sauve-mon-pc-plus-dune-fois-510930.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-27T10:12:45.000Z"
-    },
-    {
-      "title": "Bonnes résolutions 2027 : automatisez votre routine avec les « actions programmées » de Gemini (et les 15 idées à tester pendant les vacances)",
-      "url": "https://www.zdnet.fr/pratique/bonnes-resolutions-2027-automatisez-votre-routine-avec-les-actions-programmees-de-gemini-et-les-15-idees-a-tester-pendant-les-vacances-509655.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-27T02:12:23.000Z"
-    },
-    {
-      "title": "J’ai comparé le MacBook Neo neuf et un MacBook Pro M2 reconditionné : mon verdict sans appel",
-      "url": "https://www.zdnet.fr/guide-achat/jai-compare-le-macbook-neo-neuf-et-un-macbook-pro-m2-reconditionne-mon-verdict-sans-appel-510902.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-26T10:12:49.000Z"
-    },
-    {
-      "title": "PC Windows qui rame chez vos parents (ou tout juste déballé sous le sapin) ? Winhance nettoie, optimise et personnalise tout en quelques clics",
-      "url": "https://www.zdnet.fr/pratique/pc-windows-qui-rame-chez-vos-parents-ou-tout-juste-deballe-sous-le-sapin-winhance-nettoie-optimise-et-personnalise-tout-en-quelques-clics-509656.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-26T04:12:22.000Z"
-    },
-    {
-      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-25T15:27:38.000Z"
+      "date": "2026-12-28T15:18:04.000Z"
     },
     {
-      "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+      "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-24T18:19:58.000Z"
+      "date": "2026-12-28T14:32:02.000Z"
     },
     {
-      "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
-      "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
+      "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-24T16:00:00.000Z"
+      "date": "2026-12-28T14:27:14.000Z"
     },
     {
-      "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+      "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-24T15:21:41.000Z"
+      "date": "2026-12-28T14:12:00.000Z"
     },
     {
-      "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
-      "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+      "title": "Santé : Whoop souhaite que son assistant IA communique avec votre médecin",
+      "url": "https://www.zdnet.fr/actualites/sante-whoop-souhaite-que-son-assistant-ia-communique-avec-votre-medecin-511015.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-28T11:12:52.000Z"
+    },
+    {
+      "title": "Starlink veut utiliser ses lasers pour éviter la saturation du réseau mobile par satellite",
+      "url": "https://www.zdnet.fr/actualites/starlink-veut-utiliser-ses-lasers-pour-eviter-la-saturation-du-reseau-mobile-par-satellite-511011.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-28T10:12:51.000Z"
+    },
+    {
+      "title": "Deux français de plus reliés au groupe « Shinyhunters » par la justice américaine",
+      "url": "https://www.zdnet.fr/actualites/deux-francais-de-plus-relies-au-groupe-shinyhunters-par-la-justice-americaine-510993.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-28T10:12:45.000Z"
+    },
+    {
+      "title": "Chiffrement : Gemini n’aidera plus à casser les protections d’Internet",
+      "url": "https://www.zdnet.fr/actualites/chiffrement-gemini-naidera-plus-a-casser-les-protections-dinternet-511005.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-28T09:12:24.000Z"
+    },
+    {
+      "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+      "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-24T11:20:00.000Z"
+      "date": "2026-12-28T08:55:00.000Z"
     },
     {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "title": "Anthropic removes Claude app system scanner after backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-26T16:49:38.000Z"
+      "date": "2026-12-28T15:23:54.000Z"
     },
     {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-26T15:32:34.000Z"
+      "date": "2026-12-28T14:39:18.000Z"
     },
     {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-26T14:31:40.000Z"
+      "date": "2026-12-28T13:28:56.000Z"
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-26T08:47:44.000Z"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-26T06:46:11.000Z"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-25T22:10:54.000Z"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-25T18:28:52.000Z"
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-25T15:21:32.000Z"
+      "date": "2026-12-28T12:23:41.000Z"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-28T05:46:55.000Z"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-28T04:34:56.000Z"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-28T04:16:20.000Z"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2026-12-28T03:49:24.000Z"
     },
     {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
