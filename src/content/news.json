@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-28T15:29:52.275Z",
+  "updated": "2026-12-29T14:28:57.181Z",
   "items": [
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+      "source": "CNCF",
+      "category": "cloud",
+      "date": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-28T18:31:00.000Z"
+    },
+    {
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-28T15:00:00.000Z"
+    },
     {
       "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
       "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
@@ -23,13 +44,6 @@
       "date": "2026-12-25T12:00:00.000Z"
     },
     {
-      "title": "How to build your own DBaaS",
-      "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-24T20:24:41.000Z"
-    },
-    {
       "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
       "source": "AWS",
@@ -44,20 +58,6 @@
       "date": "2026-12-24T08:30:00.000Z"
     },
     {
-      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-23T22:23:00.000Z"
-    },
-    {
-      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-23T20:37:00.000Z"
-    },
-    {
       "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
       "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
       "source": "Kubernetes",
@@ -65,130 +65,130 @@
       "date": "2026-12-23T18:30:00.000Z"
     },
     {
-      "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+      "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-28T15:18:04.000Z"
+      "date": "2026-12-29T14:00:00.000Z"
     },
     {
-      "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+      "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-28T14:32:02.000Z"
+      "date": "2026-12-29T13:24:53.000Z"
     },
     {
-      "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+      "title": "Voyage : les compagnies aériennes interdiront les batteries externes de grande capacité à compter du 1er janvier",
+      "url": "https://www.zdnet.fr/actualites/voyage-les-compagnies-aeriennes-interdiront-les-batteries-externes-de-grande-capacite-a-compter-du-1er-janvier-511057.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-29T12:12:37.000Z"
+    },
+    {
+      "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-28T14:27:14.000Z"
+      "date": "2026-12-29T12:10:15.000Z"
     },
     {
-      "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+      "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-28T14:12:00.000Z"
+      "date": "2026-12-29T11:32:24.000Z"
     },
     {
-      "title": "Santé : Whoop souhaite que son assistant IA communique avec votre médecin",
-      "url": "https://www.zdnet.fr/actualites/sante-whoop-souhaite-que-son-assistant-ia-communique-avec-votre-medecin-511015.htm#xtor=RSS-1",
+      "title": "Direction Londres : GoMoWorld propose désormais 60 Go pour 19,99 €",
+      "url": "https://www.zdnet.fr/publicite/direction-londres-gomoworld-propose-desormais-60-go-pour-1999-e-511022.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-28T11:12:52.000Z"
+      "date": "2026-12-29T10:12:55.000Z"
     },
     {
-      "title": "Starlink veut utiliser ses lasers pour éviter la saturation du réseau mobile par satellite",
-      "url": "https://www.zdnet.fr/actualites/starlink-veut-utiliser-ses-lasers-pour-eviter-la-saturation-du-reseau-mobile-par-satellite-511011.htm#xtor=RSS-1",
+      "title": "OpenAI change de cap pour 2027 : priorité aux revenus plutôt qu’à la conquête de nouveaux utilisateurs",
+      "url": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-28T10:12:51.000Z"
+      "date": "2026-12-29T10:12:21.000Z"
     },
     {
-      "title": "Deux français de plus reliés au groupe « Shinyhunters » par la justice américaine",
-      "url": "https://www.zdnet.fr/actualites/deux-francais-de-plus-relies-au-groupe-shinyhunters-par-la-justice-americaine-510993.htm#xtor=RSS-1",
+      "title": "Open source : pourquoi la documentation de référence de Linux perd à nouveau son mainteneur",
+      "url": "https://www.zdnet.fr/actualites/open-source-pourquoi-la-documentation-de-reference-de-linux-perd-a-nouveau-son-mainteneur-511040.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-28T10:12:45.000Z"
+      "date": "2026-12-29T09:12:22.000Z"
     },
     {
-      "title": "Chiffrement : Gemini n’aidera plus à casser les protections d’Internet",
-      "url": "https://www.zdnet.fr/actualites/chiffrement-gemini-naidera-plus-a-casser-les-protections-dinternet-511005.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-28T09:12:24.000Z"
-    },
-    {
-      "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
-      "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+      "title": "2026, l'année des véritables débuts de l'inférence locale",
+      "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-28T08:55:00.000Z"
+      "date": "2026-12-28T12:17:00.000Z"
     },
     {
-      "title": "Anthropic removes Claude app system scanner after backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-28T15:23:54.000Z"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-28T14:39:18.000Z"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-28T13:28:56.000Z"
-    },
-    {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-28T12:23:41.000Z"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-28T05:46:55.000Z"
+      "date": "2026-12-29T12:46:39.000Z"
     },
     {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-28T04:34:56.000Z"
+      "date": "2026-12-29T12:31:15.000Z"
     },
     {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-29T12:28:42.000Z"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-28T04:16:20.000Z"
+      "date": "2026-12-29T12:15:11.000Z"
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-28T03:49:24.000Z"
+      "date": "2026-12-29T12:03:05.000Z"
     },
     {
-      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-29T10:56:50.000Z"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-29T09:16:32.000Z"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-29T08:14:58.000Z"
+    },
+    {
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-24T00:00:00.000Z"
+      "date": "2026-12-28T00:00:00.000Z"
     }
   ]
 }
