@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T14:28:57.181Z",
+  "updated": "2026-12-30T13:37:11.698Z",
   "items": [
+    {
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-29T19:50:00.000Z"
+    },
+    {
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-29T18:30:00.000Z"
+    },
+    {
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-29T18:00:00.000Z"
+    },
+    {
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-29T17:00:13.000Z"
+    },
     {
       "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
       "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
@@ -14,13 +42,6 @@
       "source": "AWS",
       "category": "cloud",
       "date": "2026-12-28T18:31:00.000Z"
-    },
-    {
-      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-28T15:00:00.000Z"
     },
     {
       "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
@@ -44,151 +65,130 @@
       "date": "2026-12-25T12:00:00.000Z"
     },
     {
-      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-24T18:09:00.000Z"
-    },
-    {
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-24T08:30:00.000Z"
-    },
-    {
-      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
-      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-      "source": "Kubernetes",
-      "category": "cloud",
-      "date": "2026-12-23T18:30:00.000Z"
-    },
-    {
-      "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+      "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-29T14:00:00.000Z"
+      "date": "2026-12-30T13:35:16.000Z"
     },
     {
-      "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+      "title": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-29T13:24:53.000Z"
+      "date": "2026-12-30T13:00:00.000Z"
     },
     {
-      "title": "Voyage : les compagnies aériennes interdiront les batteries externes de grande capacité à compter du 1er janvier",
-      "url": "https://www.zdnet.fr/actualites/voyage-les-compagnies-aeriennes-interdiront-les-batteries-externes-de-grande-capacite-a-compter-du-1er-janvier-511057.htm#xtor=RSS-1",
+      "title": "IA en entreprise : 94 % des dirigeants de PME l’utilisant affirment que celle-ci permet à leurs équipes de gagner un temps « considérable »",
+      "url": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-29T12:12:37.000Z"
+      "date": "2026-12-30T12:12:53.000Z"
     },
     {
-      "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+      "title": "Canal+ et Monoprix touchés par des cyberattaques",
+      "url": "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2026-12-30T12:12:07.000Z"
+    },
+    {
+      "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-29T12:10:15.000Z"
+      "date": "2026-12-30T11:53:13.000Z"
     },
     {
-      "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+      "title": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin",
       "source": "Le Monde Informatique",
       "category": "tech",
-      "date": "2026-12-29T11:32:24.000Z"
+      "date": "2026-12-30T10:42:20.000Z"
     },
     {
-      "title": "Direction Londres : GoMoWorld propose désormais 60 Go pour 19,99 €",
-      "url": "https://www.zdnet.fr/publicite/direction-londres-gomoworld-propose-desormais-60-go-pour-1999-e-511022.htm#xtor=RSS-1",
+      "title": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+      "url": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-29T10:12:55.000Z"
+      "date": "2026-12-30T10:12:24.000Z"
     },
     {
-      "title": "OpenAI change de cap pour 2027 : priorité aux revenus plutôt qu’à la conquête de nouveaux utilisateurs",
-      "url": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1",
+      "title": "Cadastre, amendes et ministère de l’Intérieur : le Noël mouvementé de l’administration",
+      "url": "https://www.zdnet.fr/actualites/cadastre-amendes-et-ministere-de-linterieur-le-noel-mouvemente-de-ladministration-511084.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "category": "tech",
-      "date": "2026-12-29T10:12:21.000Z"
+      "date": "2026-12-30T09:12:47.000Z"
     },
     {
-      "title": "Open source : pourquoi la documentation de référence de Linux perd à nouveau son mainteneur",
-      "url": "https://www.zdnet.fr/actualites/open-source-pourquoi-la-documentation-de-reference-de-linux-perd-a-nouveau-son-mainteneur-511040.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-29T09:12:22.000Z"
-    },
-    {
-      "title": "2026, l'année des véritables débuts de l'inférence locale",
-      "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+      "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
+      "url": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-28T12:17:00.000Z"
+      "date": "2026-12-30T03:23:00.000Z"
     },
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-29T12:46:39.000Z"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-29T12:31:15.000Z"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-29T12:28:42.000Z"
+      "date": "2026-12-30T13:10:18.000Z"
     },
     {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-30T12:51:52.000Z"
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-29T12:15:11.000Z"
+      "date": "2026-12-30T11:42:48.000Z"
     },
     {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-30T09:16:32.000Z"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-30T08:14:11.000Z"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-29T12:03:05.000Z"
+      "date": "2026-12-30T07:57:59.000Z"
     },
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "source": "BleepingComputer",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-29T10:56:50.000Z"
+      "date": "2026-12-30T05:18:45.000Z"
     },
     {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-29T09:16:32.000Z"
+      "date": "2026-12-30T02:38:42.000Z"
     },
     {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "BleepingComputer",
-      "category": "security",
-      "date": "2026-12-29T08:14:58.000Z"
-    },
-    {
-      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
       "source": "CERT-FR",
       "category": "security",
-      "date": "2026-12-28T00:00:00.000Z"
+      "date": "2026-12-30T00:00:00.000Z"
     }
   ]
 }
