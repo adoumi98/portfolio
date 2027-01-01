@@ -1,12 +1,33 @@
 {
-  "updated": "2026-12-31T13:51:00.717Z",
+  "updated": "2027-01-01T14:27:51.610Z",
   "items": [
+    {
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-31T19:46:00.000Z"
+    },
+    {
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "source": "Kubernetes",
+      "category": "cloud",
+      "date": "2026-12-31T18:30:00.000Z"
+    },
     {
       "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
       "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
       "source": "CNCF",
       "category": "cloud",
       "date": "2026-12-30T21:45:28.000Z"
+    },
+    {
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "source": "AWS",
+      "category": "cloud",
+      "date": "2026-12-30T20:33:00.000Z"
     },
     {
       "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
@@ -30,20 +51,6 @@
       "date": "2026-12-29T18:00:00.000Z"
     },
     {
-      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-29T17:10:00.000Z"
-    },
-    {
-      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
-      "source": "AWS",
-      "category": "cloud",
-      "date": "2026-12-29T17:00:13.000Z"
-    },
-    {
       "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
       "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
       "source": "CNCF",
@@ -58,11 +65,46 @@
       "date": "2026-12-28T12:00:00.000Z"
     },
     {
-      "title": "When can you retire a signing algorithm?",
-      "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-      "source": "CNCF",
-      "category": "cloud",
-      "date": "2026-12-25T12:30:00.000Z"
+      "title": "Samsung envisage de réintroduire le « S Pen » sur ses téléphones pliables en 2027",
+      "url": "https://www.zdnet.fr/actualites/samsung-envisage-de-reintroduire-le-s-pen-sur-ses-telephones-pliables-en-2027-511190.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2027-01-01T11:01:08.000Z"
+    },
+    {
+      "title": "Avast Premium Security : un ordinateur et un smartphone protégés dès 41,88 €",
+      "url": "https://www.zdnet.fr/publicite/avast-premium-security-un-ordinateur-et-un-smartphone-proteges-des-4188-e-511154.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2027-01-01T10:01:28.000Z"
+    },
+    {
+      "title": "PC Windows 11 au ralenti pendant les fêtes ? Le grand ménage gratuit (sans rien installer) pour lui redonner du souffle",
+      "url": "https://www.zdnet.fr/pratique/pc-windows-11-au-ralenti-pendant-les-fetes-le-grand-menage-gratuit-sans-rien-installer-pour-lui-redonner-du-souffle-509608.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2027-01-01T02:01:16.000Z"
+    },
+    {
+      "title": "IA : la Chine tire un bilan optimiste et compte aussi sur d’autres domaines",
+      "url": "https://www.zdnet.fr/actualites/ia-la-chine-tire-un-bilan-optimiste-et-compte-aussi-sur-dautres-domaines-511194.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "category": "tech",
+      "date": "2027-01-01T01:01:22.000Z"
+    },
+    {
+      "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-31T14:45:00.000Z"
+    },
+    {
+      "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+      "source": "Le Monde Informatique",
+      "category": "tech",
+      "date": "2026-12-31T14:15:00.000Z"
     },
     {
       "title": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
@@ -79,109 +121,67 @@
       "date": "2026-12-31T13:15:00.000Z"
     },
     {
-      "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-31T12:45:00.000Z"
-    },
-    {
-      "title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
-      "source": "Le Monde Informatique",
-      "category": "tech",
-      "date": "2026-12-31T12:01:20.000Z"
-    },
-    {
-      "title": "Vous avez reçu un Flipper Zero ? Oubliez TikTok : voici 7 hacks vraiment utiles (et bluffants) à tester pendant les vacances",
-      "url": "https://www.zdnet.fr/pratique/vous-avez-recu-un-flipper-zero-oubliez-tiktok-voici-7-hacks-vraiment-utiles-et-bluffants-a-tester-pendant-les-vacances-509667.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-31T11:12:16.000Z"
-    },
-    {
-      "title": "Un seul appareil à sécuriser ? Norton propose antivirus et VPN à tarif réduit",
-      "url": "https://www.zdnet.fr/publicite/un-seul-appareil-a-securiser-norton-propose-antivirus-et-vpn-a-tarif-reduit-511120.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-31T10:12:24.000Z"
-    },
-    {
-      "title": "IA : certains modèles perdent la moitié de leur part de marché en seulement deux semaines",
-      "url": "https://www.zdnet.fr/actualites/ia-a-peine-lances-certains-modeles-perdent-la-moitie-de-leur-part-de-marche-en-deux-semaines-511137.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-31T10:12:11.000Z"
-    },
-    {
-      "title": "L’Assemblée nationale visée par une attaque informatique, le gouvernement pressé « d’agir »",
-      "url": "https://www.zdnet.fr/actualites/lassemblee-nationale-visee-par-une-attaque-informatique-le-gouvernement-presse-dagir-511129.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "category": "tech",
-      "date": "2026-12-31T09:12:01.000Z"
-    },
-    {
-      "title": "Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires",
-      "url": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires",
+      "title": "Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI",
+      "url": "https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI",
       "source": "LeMagIT",
       "category": "tech",
-      "date": "2026-12-31T08:23:00.000Z"
+      "date": "2026-12-31T10:53:00.000Z"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-31T11:54:01.000Z"
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-31T08:51:31.000Z"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-31T08:48:35.000Z"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "source": "The Hacker News",
-      "category": "security",
-      "date": "2026-12-31T08:34:19.000Z"
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-31T08:15:23.000Z"
+      "date": "2027-01-01T13:31:39.000Z"
     },
     {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "source": "BleepingComputer",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-30T22:47:28.000Z"
+      "date": "2027-01-01T11:30:00.000Z"
     },
     {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "source": "BleepingComputer",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
       "category": "security",
-      "date": "2026-12-30T16:31:42.000Z"
+      "date": "2027-01-01T11:20:28.000Z"
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2027-01-01T10:32:44.000Z"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "category": "security",
+      "date": "2027-01-01T07:02:29.000Z"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "category": "security",
-      "date": "2026-12-30T15:26:18.000Z"
+      "date": "2026-12-31T20:56:54.000Z"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-31T16:14:11.000Z"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "category": "security",
+      "date": "2026-12-31T15:49:47.000Z"
     },
     {
       "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
